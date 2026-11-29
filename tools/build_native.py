@@ -76,6 +76,8 @@ def build(arch, sdk, theos):
         args = ['xcrun', '--sdk', 'iphoneos', 'clang++' if source.suffix == '.mm' else 'clang',
                 '-target', arch + '-apple-ios15.0', '-isysroot', sdk, '-fobjc-arc', '-fblocks', '-O2',
                 '-I'+str(ROOT/'Headers'), '-I'+str(ROOT/'Sources'), '-I'+str(theos/'include'),
+                '-I'+str(theos/'vendor/include'), '-I'+str(theos/'vendor/include/iphone'),
+                '-I'+str(theos/'include/iphone'),
                 '-Wno-everything', '-Werror=implicit-function-declaration', '-c', source, '-o', obj]
         run(*args); objects.append(obj)
     stub = out/'libsubstrate.tbd'
