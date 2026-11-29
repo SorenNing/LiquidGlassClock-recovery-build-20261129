@@ -2,6 +2,18 @@
 #import "LGClockSavedNotificationList.h"
 #import "LGClockSupport.h"
 
+@interface NSObject (LGClockNotificationListPrivate)
+- (id)structuredListViewController;
+- (UIScrollView *)listView;
+- (UIScrollView *)masterListView;
+- (id)listModel;
+- (id)masterList;
+- (BOOL)isScrolling;
+- (void)refreshVisibleRect;
+- (UIEdgeInsets)notificationStructuredListViewControllerRequestsEdgeInsetsForOverlayFooterView:(id)controller;
+- (UIEdgeInsets)notificationStructuredListViewControllerRequestsEdgeInsetsForOverlayFooterView:(id)controller forOrientation:(NSInteger)orientation;
+@end
+
 @implementation LGClockSavedNotificationList
 - (instancetype)initWithCoverSheetViewController:(CSCoverSheetViewController *)coverSheet dock:(id)dock {
     self = [super init];
@@ -87,7 +99,7 @@
 
     id structured = [self structuredListViewControllerForCombinedListViewController:combined];
     UIScrollView *listView = [self listViewForStructuredListViewController:structured];
-    UIView *container = [self dock.dockContainerView superview];
+    UIView *container = [self.dock.dockContainerView superview];
     (void)container;
 
     if (!listView || !self.dock.dockContainerView) {
@@ -143,7 +155,7 @@
     }
 
     if ([self.dock dockVisible]) {
-        double bottom = [self dockBottomYInCoverSheetView:coverSheetView];
+        double bottom = [self.dock dockBottomYInCoverSheetView:coverSheetView];
         if (bottom > 0.0) {
             return bottom;
         }

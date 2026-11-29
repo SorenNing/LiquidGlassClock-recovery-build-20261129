@@ -1,5 +1,7 @@
 // LGClockSupport.m
 #import "LGClockSupport.h"
+#import "LGClockGlassView.h"
+#import "LGClockEditorState.h"
 #import <objc/runtime.h>
 #import <notify.h>
 #import <os/lock.h>
@@ -48,6 +50,10 @@ id LGPreferencesValueForKey(NSString *key) {
     NSDictionary *cache = gPrefs;
     os_unfair_lock_unlock(&gPrefsLock);
     return cache[key];
+}
+
+id LGGlassPreferenceValue(NSString *key) {
+    return LGPreferencesValueForKey(key);
 }
 
 BOOL LGHasExplicitPreferenceValue(NSString *key) {
@@ -249,6 +255,16 @@ id LGClockHostForView(id view) {
     return [view respondsToSelector:@selector(window)] ? [view window] : nil;
 }
 
+id LGClockStateForView(id view) {
+    if (![view isKindOfClass:UIView.class]) return nil;
+    LGClockEditorState *state = LGClockLiteActiveState();
+    if (![state isKindOfClass:LGClockEditorState.class]) return nil;
+    UIView *editorView = state.controller.viewIfLoaded;
+    UIWindow *window = ((UIView *)view).window;
+    if (!editorView || !window || editorView.window != window) return nil;
+    return state;
+}
+
 #pragma mark - host / localisation
 
 BOOL LGHostEnabled(NSString *feature) {
@@ -315,6 +331,21 @@ NSHashTable *LGAllClockViews(void) {
     return views;
 }
 
+void LGRegisterClockView(id view) {
+    if (!view) return;
+    NSHashTable *views = LGAllClockViews();
+    os_unfair_lock_lock(&gLGClockViewsLock);
+    [views addObject:view];
+    os_unfair_lock_unlock(&gLGClockViewsLock);
+}
+
+void LGUnregisterClockView(id view) {
+    if (!view) return;
+    os_unfair_lock_lock(&gLGClockViewsLock);
+    [gLGClockViews removeObject:view];
+    os_unfair_lock_unlock(&gLGClockViewsLock);
+}
+
 void LGClockHookDidFire(NSString *className, NSString *selectorName, id receiver) {
     if (!receiver || !LG_globalEnabled()) return;
 
@@ -332,7 +363,7 @@ void LGClockHookDidFire(NSString *className, NSString *selectorName, id receiver
         UIView *clock = (UIView *)v;
         if (clock == host || [clock isDescendantOfView:host] || [host isDescendantOfView:clock]) {
             if ([clock respondsToSelector:@selector(refreshAppearance)]) {
-                [clock refreshAppearance];
+                [(LGClockGlassView *)clock refreshAppearance];
             }
         }
     }
@@ -370,10 +401,10 @@ BOOL LGClockLiteStoreStyle(NSDictionary *style, NSError **error) {
         return NO;
     }
     gLGClockLiteStyle = style;
-    BOOL ok = CFPreferencesSetAppValue(CFSTR("Clock.LiteStyle"),
-                                       (__bridge CFPropertyListRef)style,
-                                       (__bridge CFStringRef)kLGClockPrefsDomain);
-    ok = ok && CFPreferencesAppSynchronize((__bridge CFStringRef)kLGClockPrefsDomain);
+    CFPreferencesSetAppValue(CFSTR("Clock.LiteStyle"),
+                             (__bridge CFPropertyListRef)style,
+                             (__bridge CFStringRef)kLGClockPrefsDomain);
+    BOOL ok = CFPreferencesAppSynchronize((__bridge CFStringRef)kLGClockPrefsDomain);
     if (!ok && error) {
         *error = [NSError errorWithDomain:@"dylv.liquidass.clock"
                                      code:2

@@ -8,9 +8,6 @@
 #import <QuartzCore/QuartzCore.h>
 #import <objc/runtime.h>
 
-extern id LGGlassPreferenceValue(NSString *key);
-extern NSHashTable *LGAllClockViews(void);
-
 @implementation LGClockGlassView
 
 #pragma mark - layer / glass backing

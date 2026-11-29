@@ -5,6 +5,10 @@
 #import <notify.h>
 #import <math.h>
 
+@interface UIViewController (LGClockWidgetFocusPrivate)
+- (BOOL)isFocused;
+@end
+
 @implementation LGClockWidgetDragRelay
 
 // original IMP 0x7257c

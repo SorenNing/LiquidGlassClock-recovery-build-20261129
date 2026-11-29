@@ -7,6 +7,7 @@
 
 #import <Foundation/Foundation.h>
 #import <CoreGraphics/CoreGraphics.h>
+#import <UIKit/UIKit.h>
 
 #ifdef __cplusplus
 extern "C" {
@@ -73,6 +74,9 @@ double LGClockSavedQuickActionButtonCenterY(UIView *coverSheetView);
 
 // ---- live view registry (LGClockGlassView instances) ----
 NSHashTable *LGAllClockViews(void);
+void LGRegisterClockView(id view);
+void LGUnregisterClockView(id view);
+id LGGlassPreferenceValue(NSString *key);
 
 // Called by every system hook after %orig has run: refresh any glass clock view
 // that lives on (or under) the receiver. Class/selector are used for logging only.

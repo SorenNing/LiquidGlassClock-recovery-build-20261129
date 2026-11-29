@@ -48,6 +48,7 @@
 - (UIView *)dockContainerView;
 - (double)dockTopY;
 - (double)dockBottomY;
+- (double)dockBottomYInCoverSheetView:(UIView *)coverSheetView;
 - (double)complicationContainerHeight;
 @end
 

@@ -8,6 +8,15 @@
 #import <objc/runtime.h>
 #import <QuartzCore/QuartzCore.h>
 
+@interface NSObject (LGClockPosterLayoutPrivate)
+- (id)traitEnvironment;
+@end
+
+@interface UIView (LGClockPosterCellPrivate)
+- (UIView *)complicationRowView;
+- (NSArray *)complications;
+@end
+
 static const char kLGClockDepthMaskKey;      // assoc key for LGClockSavedPosterDepthMask
 static NSHashTable *gLGClockComplicationContainers;   // 0xfc120
 
