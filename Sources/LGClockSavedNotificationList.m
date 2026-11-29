@@ -311,9 +311,4 @@ structuredListViewController:structured];
 
 
 
-- (void).cxx_destruct {
-    _coverSheetViewController = nil;
-    _dock = nil;
-    _adjustedListView = nil;
-}
 @end

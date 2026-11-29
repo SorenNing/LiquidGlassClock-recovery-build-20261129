@@ -21,6 +21,10 @@ for cn in sorted(meta):
     if not os.path.exists(src):
         print('%s: MISSING FILE'%cn); missing+=len(want); continue
     have=impl_sels(src)
+    # .cxx_destruct is synthesized by clang/ARC for object ivars. It is
+    # not a legal Objective-C selector to spell as a source method.
+    if any(n == '.cxx_destruct' for n,t,i in meta[cn]['methods']+meta[cn]['classmethods']):
+        have.add('.cxx_destruct')
     props=set(re.findall(r'@property[^;]*?(\w+);',open(hdr).read()))
     for w in want:
         total+=1

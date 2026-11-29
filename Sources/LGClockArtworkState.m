@@ -275,7 +275,4 @@
 
 
 
-- (void).cxx_destruct {
-    _subtitle = nil;
-}
 @end

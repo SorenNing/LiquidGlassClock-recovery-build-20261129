@@ -88,10 +88,5 @@ static CGFloat LGClockTextHeight(UILabel *label, CGFloat width) {
     _footer = footer;
 }
 
-- (void).cxx_destruct {
-    _state = nil;
-    _panel = nil;
-    _footer = nil;
-}
 
 @end

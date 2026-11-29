@@ -68,9 +68,5 @@
     _pan = pan;
 }
 
-- (void).cxx_destruct {
-    _controller = nil;
-    _pan = nil;
-}
 
 @end

@@ -109,8 +109,5 @@
     _adjust = [adjust copy];
 }
 
-- (void).cxx_destruct {
-    _adjust = nil;
-}
 
 @end

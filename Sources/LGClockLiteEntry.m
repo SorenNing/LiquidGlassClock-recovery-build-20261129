@@ -129,8 +129,5 @@ static NSArray<NSString *> *LGClockLiteExcludedPrefixes(void) {
     _window = window;
 }
 
-- (void).cxx_destruct {
-    _window = nil;
-}
 
 @end

@@ -456,14 +456,4 @@
 }
 
 
-- (void).cxx_destruct {
-    _notificationList = nil;
-    _coverSheetViewController = nil;
-    _layoutController = nil;
-    _hostView = nil;
-    _depthEligibilityByReplica = nil;
-    _nativeDepthVetoByScene = nil;
-    _depthSceneByReplica = nil;
-    _overriddenDepthScenes = nil;
-}
 @end

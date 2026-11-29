@@ -80,9 +80,5 @@
 - (double)deadline { return _deadline; }
 - (void)setDeadline:(double)deadline { _deadline = deadline; }
 
-- (void).cxx_destruct {
-    [_displayLink invalidate];
-    _displayLink = nil;
-}
 
 @end

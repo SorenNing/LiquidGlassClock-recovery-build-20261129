@@ -612,13 +612,4 @@
 
 
 
-- (void).cxx_destruct {
-    _controller = nil;
-    _handle = nil;
-    _originalEmptySuperview = nil;
-    _reticleMaterial = nil;
-    _cropHint = nil;
-    _widgetPan = nil;
-    _widgetTap = nil;
-}
 @end

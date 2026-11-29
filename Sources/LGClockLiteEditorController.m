@@ -316,16 +316,4 @@
 
 
 
-- (void).cxx_destruct {
-    _timeView = nil;
-    _state = nil;
-    _previousStyle = nil;
-    _previousProgress = nil;
-    _box = nil;
-    _handle = nil;
-    _cancelButton = nil;
-    _doneButton = nil;
-    _hiddenViews = nil;
-    _gestures = nil;
-}
 @end

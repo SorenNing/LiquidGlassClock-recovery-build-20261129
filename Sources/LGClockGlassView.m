@@ -321,17 +321,4 @@ extern NSHashTable *LGAllClockViews(void);
 }
 
 
-- (void).cxx_destruct {
-    _vibrance = nil;
-    _material = nil;
-    _colorTint = nil;
-    _glyphMask = nil;
-    _blur = nil;
-    _glass = nil;
-    _clockSpecular = nil;
-    _specularVibrance = nil;
-    _digitPaths = nil;
-    _digitText = nil;
-    _clockColor = nil;
-}
 @end

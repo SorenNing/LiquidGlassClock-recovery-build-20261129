@@ -135,11 +135,4 @@
 }
 
 
-- (void).cxx_destruct {
-    _stockLabel = nil;
-    _stockTimeView = nil;
-    _stockDateView = nil;
-    _renderedText = nil;
-    _glass = nil;
-}
 @end

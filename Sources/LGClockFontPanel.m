@@ -332,20 +332,4 @@
 
 
 
-- (void).cxx_destruct {
-    _picker = nil;
-    _state = nil;
-    _mode = nil;
-    _weightPanel = nil;
-    _slider = nil;
-    _label = nil;
-    _valueButton = nil;
-    _softnessSlider = nil;
-    _softnessLabel = nil;
-    _softnessValueButton = nil;
-    _componentStack = nil;
-    _nativeFontController = nil;
-    _modeContainer = nil;
-    _weightContainer = nil;
-}
 @end

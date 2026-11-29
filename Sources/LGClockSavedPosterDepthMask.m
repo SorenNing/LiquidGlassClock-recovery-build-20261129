@@ -13,8 +13,5 @@
     _masks = masks;
 }
 
-- (void).cxx_destruct {
-    _masks = nil;
-}
 
 @end
