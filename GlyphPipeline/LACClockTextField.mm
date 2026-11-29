@@ -90,22 +90,26 @@ static CTParagraphStyleRef LACParagraph(NSParagraphStyle *p) {
 
 static NSAttributedString *LACSource(UILabel *label) {
     if (label.attributedText.length) {
-        NSMutableAttributedString *s=[label.attributedText mutableCopy];
-        [label.attributedText enumerateAttributesInRange:NSMakeRange(0,s.length) options:0
+        NSAttributedString *original=label.attributedText;
+        // Start with no attributes: replacing an equal value on mutableCopy
+        // may preserve the original attribute-store entry and its mutable value.
+        NSMutableAttributedString *s=[[NSMutableAttributedString alloc] initWithString:original.string];
+        [original enumerateAttributesInRange:NSMakeRange(0,original.length) options:0
             usingBlock:^(NSDictionary *attrs, NSRange range, BOOL *stop) {
                 (void)stop;
-                /* Deep-copy mutable paragraph styles for correct cache equality. */
+                NSMutableDictionary *frozen=[attrs mutableCopy];
                 id p=attrs[NSParagraphStyleAttributeName];
                 if ([p isKindOfClass:NSParagraphStyle.class])
-                    [s addAttribute:NSParagraphStyleAttributeName value:[p copy] range:range];
+                    frozen[NSParagraphStyleAttributeName]=[p copy];
                 /* NSAttributedString copy does not deep-copy attribute values. */
                 for (NSString *key in @[NSWritingDirectionAttributeName,
                         (__bridge NSString *)kCTWritingDirectionAttributeName,
                         (__bridge NSString *)kCTLanguageAttributeName]) {
                     id value=attrs[key];
                     if ([value conformsToProtocol:@protocol(NSCopying)])
-                        [s addAttribute:key value:[value copy] range:range];
+                        frozen[key]=[value copy];
                 }
+                [s setAttributes:frozen range:range];
             }];
         return s;
     }
