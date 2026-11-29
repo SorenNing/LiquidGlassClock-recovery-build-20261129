@@ -13,7 +13,7 @@ def impl_sels(path):
         out.add(''.join(p+':' for p in parts) if parts else body.strip())
     return out
 
-total=missing=0
+total=missing=generated=0
 for cn in sorted(meta):
     want=set(n for n,t,i in meta[cn]['methods']+meta[cn]['classmethods'] if n)
     src=os.path.join(root,'Sources','%s.m'%cn)
@@ -25,6 +25,7 @@ for cn in sorted(meta):
     # not a legal Objective-C selector to spell as a source method.
     if any(n == '.cxx_destruct' for n,t,i in meta[cn]['methods']+meta[cn]['classmethods']):
         have.add('.cxx_destruct')
+        generated += 1
     props=set(re.findall(r'@property[^;]*?(\w+);',open(hdr).read()))
     for w in want:
         total+=1
@@ -32,5 +33,5 @@ for cn in sorted(meta):
         if w.rstrip(':') in props: continue
         if w.startswith('set') and w[3:].lower() in {p.lower() for p in props}: continue
         print('%s: missing %s'%(cn,w)); missing+=1
-print('%d/%d methods implemented'%(total-missing,total))
+print('%d/%d metadata entries accounted for: %d source/property entries, %d ARC-generated destructors; not a compile or behavior check' % (total-missing, total, total-missing-generated, generated))
 sys.exit(1 if missing else 0)
