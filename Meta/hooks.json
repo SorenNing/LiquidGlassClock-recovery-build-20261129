@@ -1,0 +1,3857 @@
+[
+ {
+  "site": "0x48c4",
+  "cls": "UIBezierPath",
+  "sel": "bezierPathWithRoundedRect:cornerRadius:",
+  "repl": "0x4c30",
+  "orig": "0xfb3d8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x48ec",
+  "cls": "UIBezierPath",
+  "sel": "bezierPathWithRoundedRect:byRoundingCorners:cornerRadii:",
+  "repl": "0x4cc0",
+  "orig": "0xfb3e0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4920",
+  "cls": "_UIBatteryView",
+  "sel": "layoutSubviews",
+  "repl": "0x4d48",
+  "orig": "0xfb3e8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x494c",
+  "cls": "_UIBatteryView",
+  "sel": "_updateFillLayer",
+  "repl": "0x59c8",
+  "orig": "0xfb3f0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4978",
+  "cls": "_UIBatteryView",
+  "sel": "_updateBodyLayers",
+  "repl": "0x5a44",
+  "orig": "0xfb3f8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x49a4",
+  "cls": "_UIBatteryView",
+  "sel": "_updateBodyColors",
+  "repl": "0x5aac",
+  "orig": "0xfb400",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x49cc",
+  "cls": "_UIBatteryView",
+  "sel": "pinColor",
+  "repl": "0x5aec",
+  "orig": "0xfb408",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x49f4",
+  "cls": "_UIBatteryView",
+  "sel": "rounded",
+  "repl": "0x5cb0",
+  "orig": "0xfb410",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4a20",
+  "cls": "_UIBatteryView",
+  "sel": "_percentageFontSizeForIconSize:",
+  "repl": "0x5d0c",
+  "orig": "0xfb418",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4a48",
+  "cls": "_UIBatteryView",
+  "sel": "_percentageFontSizeForTraitCollection:",
+  "repl": "0x5d84",
+  "orig": "0xfb420",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4a70",
+  "cls": "_UIBatteryView",
+  "sel": "_outsideCornerRadiusForTraitCollection:",
+  "repl": "0x5dfc",
+  "orig": "0xfb428",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4a98",
+  "cls": "_UIBatteryView",
+  "sel": "_insideCornerRadiusForTraitCollection:",
+  "repl": "0x5ef8",
+  "orig": "0xfb430",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4ac0",
+  "cls": "_UIBatteryView",
+  "sel": "_fillLayerFrame:cornerRadius:",
+  "repl": "0x5f78",
+  "orig": "0xfb438",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4b00",
+  "cls": "_UIStaticBatteryView",
+  "sel": "_updateFillLayer",
+  "repl": "0x6194",
+  "orig": "0xfb440",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4b24",
+  "cls": "_UIStaticBatteryView",
+  "sel": "_updateBodyLayers",
+  "repl": "0x6210",
+  "orig": "0xfb448",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4b48",
+  "cls": "_UIStaticBatteryView",
+  "sel": "_updateBodyColors",
+  "repl": "0x6278",
+  "orig": "0xfb450",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4b84",
+  "cls": "STUIStatusBarStaticBatteryView",
+  "sel": "_percentageFontSizeForIconSize:",
+  "repl": "0x62b8",
+  "orig": "0xfb458",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x8590",
+  "cls": "UIView",
+  "sel": "didMoveToSuperview",
+  "repl": "0x899c",
+  "orig": "0xfb468",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x85bc",
+  "cls": "UIView",
+  "sel": "layoutSubviews",
+  "repl": "0x89dc",
+  "orig": "0xfb470",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x85e4",
+  "cls": "UIView",
+  "sel": "setBackgroundColor:",
+  "repl": "0x8a1c",
+  "orig": "0xfb478",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x8618",
+  "cls": "UILabel",
+  "sel": "textRectForBounds:limitedToNumberOfLines:",
+  "repl": "0x8b40",
+  "orig": "0xfb480",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x8640",
+  "cls": "UILabel",
+  "sel": "drawTextInRect:",
+  "repl": "0x8c08",
+  "orig": "0xfb488",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x8678",
+  "cls": "_UIInterfaceActionGroupHeaderScrollView",
+  "sel": "didMoveToWindow",
+  "repl": "0x8cc0",
+  "orig": "0xfb490",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x869c",
+  "cls": "_UIInterfaceActionGroupHeaderScrollView",
+  "sel": "layoutSubviews",
+  "repl": "0x8d00",
+  "orig": "0xfb498",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x86d0",
+  "cls": "_UIInterfaceActionCustomViewRepresentationView",
+  "sel": "intrinsicContentSize",
+  "repl": "0x8d40",
+  "orig": "0xfb4a0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x86f8",
+  "cls": "_UIInterfaceActionCustomViewRepresentationView",
+  "sel": "sizeThatFits:",
+  "repl": "0x8dac",
+  "orig": "0xfb4a8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x87bc",
+  "cls": "_UIInterfaceActionCustomViewRepresentationView",
+  "sel": "didMoveToWindow",
+  "repl": "0x8fd0",
+  "orig": "0xfb4b0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x87e0",
+  "cls": "_UIInterfaceActionCustomViewRepresentationView",
+  "sel": "layoutSubviews",
+  "repl": "0x91e8",
+  "orig": "0xfb4b8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x880c",
+  "cls": "_UIAlertControllerActionView",
+  "sel": "layoutSubviews",
+  "repl": "0x9228",
+  "orig": "0xfb4c0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x883c",
+  "cls": "_UIInterfaceActionVibrantSeparatorView",
+  "sel": "didMoveToWindow",
+  "repl": "0x9290",
+  "orig": "0xfb4c8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x8860",
+  "cls": "_UIInterfaceActionVibrantSeparatorView",
+  "sel": "layoutSubviews",
+  "repl": "0x9314",
+  "orig": "0xfb4d0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x8888",
+  "cls": "_UIInterfaceActionVibrantSeparatorView",
+  "sel": "setHidden:",
+  "repl": "0x9398",
+  "orig": "0xfb4d8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x88b0",
+  "cls": "_UIInterfaceActionVibrantSeparatorView",
+  "sel": "setAlpha:",
+  "repl": "0x9414",
+  "orig": "0xfb4e0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x88e4",
+  "cls": "UIAlertController",
+  "sel": "viewWillDisappear:",
+  "repl": "0x9498",
+  "orig": "0xfb4e8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x890c",
+  "cls": "UIAlertController",
+  "sel": "viewDidAppear:",
+  "repl": "0x9564",
+  "orig": "0xfb4f0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x8934",
+  "cls": "UIAlertController",
+  "sel": "viewDidLayoutSubviews",
+  "repl": "0x95d4",
+  "orig": "0xfb4f8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x895c",
+  "cls": "UIAlertController",
+  "sel": "viewDidDisappear:",
+  "repl": "0x9680",
+  "orig": "0xfb500",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0xdf64",
+  "cls": "SBIconImageView",
+  "sel": "didMoveToWindow",
+  "repl": "0xe0fc",
+  "orig": "0xfb508",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0xdf8c",
+  "cls": "SBIconImageView",
+  "sel": "layoutSubviews",
+  "repl": "0xe13c",
+  "orig": "0xfb510",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0xdfc0",
+  "cls": "SBIconView",
+  "sel": "setHighlighted:animated:",
+  "repl": "0xe17c",
+  "orig": "0xfb518",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0xdfe8",
+  "cls": "SBIconView",
+  "sel": "setHighlighted:",
+  "repl": "0xe1bc",
+  "orig": "0xfb520",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0xe010",
+  "cls": "SBIconView",
+  "sel": "setTouchDown:",
+  "repl": "0xe1fc",
+  "orig": "0xfb528",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0xe038",
+  "cls": "SBIconView",
+  "sel": "setCrossfadeFraction:",
+  "repl": "0xe23c",
+  "orig": "0xfb530",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0xe060",
+  "cls": "SBIconView",
+  "sel": "setMorphingFraction:",
+  "repl": "0xe2dc",
+  "orig": "0xfb538",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0xe088",
+  "cls": "SBIconView",
+  "sel": "setEditing:animated:",
+  "repl": "0xe37c",
+  "orig": "0xfb540",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0xe0b0",
+  "cls": "SBIconView",
+  "sel": "setEditing:",
+  "repl": "0xe3bc",
+  "orig": "0xfb548",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0xf09c",
+  "cls": "SBHLibraryCategoryPodBackgroundView",
+  "sel": "didMoveToWindow",
+  "repl": "0xf164",
+  "orig": "0xfb570",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0xf0c8",
+  "cls": "SBHLibraryCategoryPodBackgroundView",
+  "sel": "layoutSubviews",
+  "repl": "0xf1f0",
+  "orig": "0xfb578",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0xf0f0",
+  "cls": "SBHLibraryCategoryPodBackgroundView",
+  "sel": "setHidden:",
+  "repl": "0xf230",
+  "orig": "0xfb580",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0xf120",
+  "cls": "SBHSearchTextField",
+  "sel": "didMoveToWindow",
+  "repl": "0xf294",
+  "orig": "0xfb588",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1109c",
+  "cls": "CALayer",
+  "sel": "addAnimation:forKey:",
+  "repl": "0x118a0",
+  "orig": "0xfb5a0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x110d0",
+  "cls": "CATransaction",
+  "sel": "setAnimationDuration:",
+  "repl": "0x11964",
+  "orig": "0xfb5a8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11104",
+  "cls": "HNDRocker",
+  "sel": "_usesCircularNubbit",
+  "repl": "0x11998",
+  "orig": "0xfb5b0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11198",
+  "cls": "HNDRocker",
+  "sel": "_loadInitialMenuItems",
+  "repl": "0x12024",
+  "orig": "0xfb5b8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x111c0",
+  "cls": "HNDRocker",
+  "sel": "_loadMoreMenuItems",
+  "repl": "0x12064",
+  "orig": "0xfb5c0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x111e8",
+  "cls": "HNDRocker",
+  "sel": "_loadGesturesMenuItems",
+  "repl": "0x120a4",
+  "orig": "0xfb5c8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11210",
+  "cls": "HNDRocker",
+  "sel": "_loadRotateMenuItems",
+  "repl": "0x120e4",
+  "orig": "0xfb5d0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11238",
+  "cls": "HNDRocker",
+  "sel": "_loadScrollMenuItems",
+  "repl": "0x12124",
+  "orig": "0xfb5d8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11260",
+  "cls": "HNDRocker",
+  "sel": "_loadHardwareMenuItems",
+  "repl": "0x12164",
+  "orig": "0xfb5e0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11288",
+  "cls": "HNDRocker",
+  "sel": "_loadFavoritesMenuItems",
+  "repl": "0x121a4",
+  "orig": "0xfb5e8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x112b0",
+  "cls": "HNDRocker",
+  "sel": "_loadDwellMenuItems",
+  "repl": "0x121e4",
+  "orig": "0xfb5f0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x112d8",
+  "cls": "HNDRocker",
+  "sel": "_loadSecureIntentMenuItems",
+  "repl": "0x12224",
+  "orig": "0xfb5f8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11300",
+  "cls": "HNDRocker",
+  "sel": "performPress:type:source:",
+  "repl": "0x12264",
+  "orig": "0xfb600",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11328",
+  "cls": "HNDRocker",
+  "sel": "setFullMenuVisible:atPoint:",
+  "repl": "0x122a4",
+  "orig": "0xfb608",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11350",
+  "cls": "HNDRocker",
+  "sel": "_menuExited",
+  "repl": "0x123d8",
+  "orig": "0xfb610",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11378",
+  "cls": "HNDRocker",
+  "sel": "didMoveToWindow",
+  "repl": "0x124d4",
+  "orig": "0xfb618",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x113a0",
+  "cls": "HNDRocker",
+  "sel": "layoutSubviews",
+  "repl": "0x12694",
+  "orig": "0xfb620",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x113c8",
+  "cls": "HNDRocker",
+  "sel": "setFrame:",
+  "repl": "0x12830",
+  "orig": "0xfb628",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x113f0",
+  "cls": "HNDRocker",
+  "sel": "setBounds:",
+  "repl": "0x128e4",
+  "orig": "0xfb630",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11418",
+  "cls": "HNDRocker",
+  "sel": "fadeNubbit",
+  "repl": "0x12998",
+  "orig": "0xfb638",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11440",
+  "cls": "HNDRocker",
+  "sel": "_updateNubbitFadedProperties",
+  "repl": "0x12a64",
+  "orig": "0xfb640",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11468",
+  "cls": "HNDRocker",
+  "sel": "handleRealDownEvent:",
+  "repl": "0x12b30",
+  "orig": "0xfb648",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11490",
+  "cls": "HNDRocker",
+  "sel": "handleRealMoveEvent:maxOrb:currentForce:",
+  "repl": "0x12c3c",
+  "orig": "0xfb650",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x114b8",
+  "cls": "HNDRocker",
+  "sel": "handleRealUpEvent:maxOrb:",
+  "repl": "0x12d48",
+  "orig": "0xfb658",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x114e0",
+  "cls": "HNDRocker",
+  "sel": "_updateSelectedButtonWithPoint:",
+  "repl": "0x12dd4",
+  "orig": "0xfb660",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11508",
+  "cls": "HNDRocker",
+  "sel": "showNubbitPressedState:",
+  "repl": "0x12ec4",
+  "orig": "0xfb668",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11530",
+  "cls": "HNDRocker",
+  "sel": "transitionNubbitToMenu:concurrentAnimation:animationCompleted:",
+  "repl": "0x12f74",
+  "orig": "0xfb670",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11558",
+  "cls": "HNDRocker",
+  "sel": "transitionMenuToNubbit:changeAlpha:animate:",
+  "repl": "0x13274",
+  "orig": "0xfb678",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11754",
+  "cls": "HNDDisplayManager",
+  "sel": "showMenu:",
+  "repl": "0x140d0",
+  "orig": "0xfb680",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1177c",
+  "cls": "HNDDisplayManager",
+  "sel": "showCircleMenu:",
+  "repl": "0x1410c",
+  "orig": "0xfb688",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x117a4",
+  "cls": "HNDDisplayManager",
+  "sel": "setNubbitMoving:",
+  "repl": "0x14148",
+  "orig": "0xfb690",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x117cc",
+  "cls": "HNDDisplayManager",
+  "sel": "_repositionNubbitAfterLift:",
+  "repl": "0x141d8",
+  "orig": "0xfb698",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11800",
+  "cls": "HNDRockerButton",
+  "sel": "setHighlighted:",
+  "repl": "0x14230",
+  "orig": "0xfb6a0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x11828",
+  "cls": "HNDRockerButton",
+  "sel": "performPress:",
+  "repl": "0x14364",
+  "orig": "0xfb6a8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x149e8",
+  "cls": "MTMaterialView",
+  "sel": "didMoveToWindow",
+  "repl": "0x14b88",
+  "orig": "0xfb6b0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x14a10",
+  "cls": "MTMaterialView",
+  "sel": "layoutSubviews",
+  "repl": "0x14bf4",
+  "orig": "0xfb6b8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x14a44",
+  "cls": "UILabel",
+  "sel": "setTextColor:",
+  "repl": "0x14c34",
+  "orig": "0xfb6c0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x14a6c",
+  "cls": "UILabel",
+  "sel": "setAttributedText:",
+  "repl": "0x14cd8",
+  "orig": "0xfb6c8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x14a90",
+  "cls": "UILabel",
+  "sel": "didMoveToWindow",
+  "repl": "0x14d80",
+  "orig": "0xfb6d0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x14ab8",
+  "cls": "UILabel",
+  "sel": "traitCollectionDidChange:",
+  "repl": "0x14e58",
+  "orig": "0xfb6d8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x14aec",
+  "cls": "NCNotificationShortLookViewController",
+  "sel": "viewDidLoad",
+  "repl": "0x14f30",
+  "orig": "0xfb6e0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x14b14",
+  "cls": "NCNotificationShortLookViewController",
+  "sel": "viewDidLayoutSubviews",
+  "repl": "0x14f70",
+  "orig": "0xfb6e8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x14b3c",
+  "cls": "NCNotificationShortLookViewController",
+  "sel": "viewDidAppear:",
+  "repl": "0x14fb0",
+  "orig": "0xfb6f0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x16780",
+  "cls": "UIVisualEffectView",
+  "sel": "didMoveToWindow",
+  "repl": "0x16a94",
+  "orig": "0xfb700",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x167ac",
+  "cls": "UIVisualEffectView",
+  "sel": "layoutSubviews",
+  "repl": "0x16bd8",
+  "orig": "0xfb708",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x167d8",
+  "cls": "UICollectionView",
+  "sel": "layoutSubviews",
+  "repl": "0x16c90",
+  "orig": "0xfb710",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x16804",
+  "cls": "_UIContextMenuContainerView",
+  "sel": "layoutSubviews",
+  "repl": "0x16f30",
+  "orig": "0xfb718",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x16834",
+  "cls": "_UIContextMenuListView",
+  "sel": "didMoveToWindow",
+  "repl": "0x16fa0",
+  "orig": "0xfb720",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1685c",
+  "cls": "_UIContextMenuListView",
+  "sel": "didAddSubview:",
+  "repl": "0x17268",
+  "orig": "0xfb728",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x16880",
+  "cls": "_UIContextMenuListView",
+  "sel": "layoutSubviews",
+  "repl": "0x172e8",
+  "orig": "0xfb730",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x168a8",
+  "cls": "_UIContextMenuListView",
+  "sel": "highlightItemAtIndexPath:",
+  "repl": "0x17618",
+  "orig": "0xfb738",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x168d0",
+  "cls": "_UIContextMenuListView",
+  "sel": "unHighlightItemAtIndexPath:",
+  "repl": "0x17734",
+  "orig": "0xfb740",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x16900",
+  "cls": "_UIContextMenuView",
+  "sel": "_handleSelectionGesture:",
+  "repl": "0x17828",
+  "orig": "0xfb748",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x16934",
+  "cls": "_UIContextMenuCell",
+  "sel": "preferredLayoutAttributesFittingAttributes:",
+  "repl": "0x17a1c",
+  "orig": "0xfb750",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x16958",
+  "cls": "_UIContextMenuCell",
+  "sel": "layoutSubviews",
+  "repl": "0x17b4c",
+  "orig": "0xfb758",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x16980",
+  "cls": "_UIContextMenuCell",
+  "sel": "setHighlighted:",
+  "repl": "0x17c54",
+  "orig": "0xfb760",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x169a8",
+  "cls": "_UIContextMenuCell",
+  "sel": "setSelected:",
+  "repl": "0x17d38",
+  "orig": "0xfb768",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x169d4",
+  "cls": "_UIContextMenuCellContentView",
+  "sel": "layoutSubviews",
+  "repl": "0x17e18",
+  "orig": "0xfb770",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x16a18",
+  "cls": "_UIContextMenuPlatformMetrics",
+  "sel": "sectionInsets",
+  "repl": "0x18014",
+  "orig": "0xfb778",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x16a40",
+  "cls": "_UIContextMenuPlatformMetrics",
+  "sel": "itemSeparatorHeight",
+  "repl": "0x18078",
+  "orig": "0xfb780",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x16a68",
+  "cls": "_UIContextMenuPlatformMetrics",
+  "sel": "sectionSeparatorHeight",
+  "repl": "0x180dc",
+  "orig": "0xfb788",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1cdfc",
+  "cls": "CCUIContentModuleContainerView",
+  "sel": "layoutSubviews",
+  "repl": "0x1d2b4",
+  "orig": "0xfb7a8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1ce28",
+  "cls": "CCUIContentModuleContainerView",
+  "sel": "didMoveToWindow",
+  "repl": "0x1d2f4",
+  "orig": "0xfb7b0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1ce54",
+  "cls": "CCUIContentModuleContentContainerView",
+  "sel": "layoutSubviews",
+  "repl": "0x1d334",
+  "orig": "0xfb7b8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1ce80",
+  "cls": "CCUIContentModuleContentContainer",
+  "sel": "layoutSubviews",
+  "repl": "0x1d374",
+  "orig": "0xfb7c0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1ceb0",
+  "cls": "CCUIButtonModuleView",
+  "sel": "layoutSubviews",
+  "repl": "0x1d3b4",
+  "orig": "0xfb7c8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1ced4",
+  "cls": "CCUIButtonModuleView",
+  "sel": "didMoveToWindow",
+  "repl": "0x1d3f4",
+  "orig": "0xfb7d0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1cf04",
+  "cls": "CCUIContinuousSliderView",
+  "sel": "layoutSubviews",
+  "repl": "0x1d434",
+  "orig": "0xfb7d8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1cf28",
+  "cls": "CCUIContinuousSliderView",
+  "sel": "didMoveToWindow",
+  "repl": "0x1d474",
+  "orig": "0xfb7e0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1cf58",
+  "cls": "MRUContinuousSliderView",
+  "sel": "layoutSubviews",
+  "repl": "0x1d4b4",
+  "orig": "0xfb7e8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1cf7c",
+  "cls": "MRUContinuousSliderView",
+  "sel": "didMoveToWindow",
+  "repl": "0x1d4f4",
+  "orig": "0xfb7f0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1cfb0",
+  "cls": "CCUIModularControlCenterOverlayViewController",
+  "sel": "viewWillAppear:",
+  "repl": "0x1d534",
+  "orig": "0xfb7f8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1cfd8",
+  "cls": "CCUIModularControlCenterOverlayViewController",
+  "sel": "viewDidAppear:",
+  "repl": "0x1d6ec",
+  "orig": "0xfb800",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1d000",
+  "cls": "CCUIModularControlCenterOverlayViewController",
+  "sel": "viewWillDisappear:",
+  "repl": "0x1d744",
+  "orig": "0xfb808",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1d028",
+  "cls": "CCUIModularControlCenterOverlayViewController",
+  "sel": "viewDidLayoutSubviews",
+  "repl": "0x1d79c",
+  "orig": "0xfb810",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1d060",
+  "cls": "CAFilter",
+  "sel": "setValue:forKey:",
+  "repl": "0x1d7f4",
+  "orig": "0xfb818",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1d08c",
+  "cls": "CAFilter",
+  "sel": "setValue:forKeyPath:",
+  "repl": "0x1d92c",
+  "orig": "0xfb820",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1d0c0",
+  "cls": "CALayer",
+  "sel": "setCornerRadius:",
+  "repl": "0x1dacc",
+  "orig": "0xfb828",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1d0e8",
+  "cls": "CALayer",
+  "sel": "setFilters:",
+  "repl": "0x1db58",
+  "orig": "0xfb830",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1d10c",
+  "cls": "CALayer",
+  "sel": "setValue:forKey:",
+  "repl": "0x1dc6c",
+  "orig": "0xfb838",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1d130",
+  "cls": "CALayer",
+  "sel": "setValue:forKeyPath:",
+  "repl": "0x1ddb0",
+  "orig": "0xfb840",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1d158",
+  "cls": "CALayer",
+  "sel": "addAnimation:forKey:",
+  "repl": "0x1def0",
+  "orig": "0xfb848",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1d22c",
+  "cls": "MRUControlCenterView",
+  "sel": "layoutSubviews",
+  "repl": "0x1e248",
+  "orig": "0xfb860",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x1d258",
+  "cls": "MRUNowPlayingView",
+  "sel": "layoutSubviews",
+  "repl": "0x1e288",
+  "orig": "0xfb868",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28370",
+  "cls": "_UINavigationBarTitleControl",
+  "sel": "layoutSubviews",
+  "repl": "0x29098",
+  "orig": "0xfb8a0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x283a8",
+  "cls": "_UINavigationBarContentView",
+  "sel": "setClipsToBounds:",
+  "repl": "0x29150",
+  "orig": "0xfb8a8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x283cc",
+  "cls": "_UINavigationBarContentView",
+  "sel": "layoutSubviews",
+  "repl": "0x291bc",
+  "orig": "0xfb8b0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x283fc",
+  "cls": "CALayer",
+  "sel": "setMasksToBounds:",
+  "repl": "0x2928c",
+  "orig": "0xfb8b8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28434",
+  "cls": "UIViewControllerWrapperView",
+  "sel": "didMoveToWindow",
+  "repl": "0x29304",
+  "orig": "0xfb8c0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28458",
+  "cls": "UIViewControllerWrapperView",
+  "sel": "layoutSubviews",
+  "repl": "0x29344",
+  "orig": "0xfb8c8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28488",
+  "cls": "UINavigationBar",
+  "sel": "setClipsToBounds:",
+  "repl": "0x29384",
+  "orig": "0xfb8d0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x284ac",
+  "cls": "UINavigationBar",
+  "sel": "didMoveToWindow",
+  "repl": "0x2940c",
+  "orig": "0xfb8d8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x284d0",
+  "cls": "UINavigationBar",
+  "sel": "layoutSubviews",
+  "repl": "0x29450",
+  "orig": "0xfb8e0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28504",
+  "cls": "UIView",
+  "sel": "setBounds:",
+  "repl": "0x294ec",
+  "orig": "0xfb8e8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x2852c",
+  "cls": "UIView",
+  "sel": "setFrame:",
+  "repl": "0x29624",
+  "orig": "0xfb8f0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28560",
+  "cls": "_UIButtonBarStackView",
+  "sel": "resizableSnapshotViewFromRect:afterScreenUpdates:withCapInsets:",
+  "repl": "0x2975c",
+  "orig": "0xfb8f8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28584",
+  "cls": "_UIButtonBarStackView",
+  "sel": "didMoveToWindow",
+  "repl": "0x299ec",
+  "orig": "0xfb900",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x285a8",
+  "cls": "_UIButtonBarStackView",
+  "sel": "layoutSubviews",
+  "repl": "0x29a34",
+  "orig": "0xfb908",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x285dc",
+  "cls": "_UIButtonBarButton",
+  "sel": "configureFromBarItem:withAppearanceDelegate:",
+  "repl": "0x29c94",
+  "orig": "0xfb910",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28604",
+  "cls": "_UIButtonBarButton",
+  "sel": "setHighlighted:",
+  "repl": "0x29dd8",
+  "orig": "0xfb918",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x2862c",
+  "cls": "_UIButtonBarButton",
+  "sel": "setBackButtonMaskEnabled:",
+  "repl": "0x29ecc",
+  "orig": "0xfb920",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28650",
+  "cls": "_UIButtonBarButton",
+  "sel": "didMoveToWindow",
+  "repl": "0x29f98",
+  "orig": "0xfb928",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28674",
+  "cls": "_UIButtonBarButton",
+  "sel": "layoutSubviews",
+  "repl": "0x29fe0",
+  "orig": "0xfb930",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x286a0",
+  "cls": "_UIButtonBarButton",
+  "sel": "beginTrackingWithTouch:withEvent:",
+  "repl": "0x2a128",
+  "orig": "0xfb938",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x286cc",
+  "cls": "_UIButtonBarButton",
+  "sel": "continueTrackingWithTouch:withEvent:",
+  "repl": "0x2a2a8",
+  "orig": "0xfb940",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x286f8",
+  "cls": "_UIButtonBarButton",
+  "sel": "endTrackingWithTouch:withEvent:",
+  "repl": "0x2a418",
+  "orig": "0xfb948",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28724",
+  "cls": "_UIButtonBarButton",
+  "sel": "cancelTrackingWithEvent:",
+  "repl": "0x2a4ec",
+  "orig": "0xfb950",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28754",
+  "cls": "_UITAMICAdaptorView",
+  "sel": "didMoveToWindow",
+  "repl": "0x2a5c0",
+  "orig": "0xfb958",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28778",
+  "cls": "_UITAMICAdaptorView",
+  "sel": "layoutSubviews",
+  "repl": "0x2a608",
+  "orig": "0xfb960",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x287ac",
+  "cls": "UIControl",
+  "sel": "setEnabled:",
+  "repl": "0x2a68c",
+  "orig": "0xfb968",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x287dc",
+  "cls": "UIButton",
+  "sel": "layoutSubviews",
+  "repl": "0x2a794",
+  "orig": "0xfb970",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28800",
+  "cls": "UIButton",
+  "sel": "didMoveToWindow",
+  "repl": "0x2a924",
+  "orig": "0xfb978",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x2882c",
+  "cls": "UIButton",
+  "sel": "setTintColor:",
+  "repl": "0x2aa54",
+  "orig": "0xfb980",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28854",
+  "cls": "UIButton",
+  "sel": "setTitleColor:forState:",
+  "repl": "0x2aafc",
+  "orig": "0xfb988",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x2887c",
+  "cls": "UIButton",
+  "sel": "setAttributedTitle:forState:",
+  "repl": "0x2abc0",
+  "orig": "0xfb990",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x288a0",
+  "cls": "UIButton",
+  "sel": "beginTrackingWithTouch:withEvent:",
+  "repl": "0x2ac64",
+  "orig": "0xfb998",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x288c4",
+  "cls": "UIButton",
+  "sel": "continueTrackingWithTouch:withEvent:",
+  "repl": "0x2ad08",
+  "orig": "0xfb9a0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x288e8",
+  "cls": "UIButton",
+  "sel": "endTrackingWithTouch:withEvent:",
+  "repl": "0x2ada4",
+  "orig": "0xfb9a8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x2890c",
+  "cls": "UIButton",
+  "sel": "cancelTrackingWithEvent:",
+  "repl": "0x2ae3c",
+  "orig": "0xfb9b0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28938",
+  "cls": "UIImageView",
+  "sel": "setTintColor:",
+  "repl": "0x2aed4",
+  "orig": "0xfb9b8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28964",
+  "cls": "_UIModernBarButton",
+  "sel": "layoutSubviews",
+  "repl": "0x2afbc",
+  "orig": "0xfb9c0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28998",
+  "cls": "UIButtonLabel",
+  "sel": "setAttributedText:",
+  "repl": "0x2b104",
+  "orig": "0xfb9c8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x289c0",
+  "cls": "UIButtonLabel",
+  "sel": "_textColorFollowsTintColor",
+  "repl": "0x2b1a0",
+  "orig": "0xfb9d0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x289e8",
+  "cls": "UIButtonLabel",
+  "sel": "_updateTextColorWithFallbackColorIfNeeded",
+  "repl": "0x2b1fc",
+  "orig": "0xfb9d8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28a3c",
+  "cls": "SFUnifiedBarButtonView",
+  "sel": "setEnabled:",
+  "repl": "0x2b314",
+  "orig": "0xfb9e0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28a64",
+  "cls": "SFUnifiedBarButtonView",
+  "sel": "setHidden:",
+  "repl": "0x2b3a4",
+  "orig": "0xfb9e8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28a88",
+  "cls": "SFUnifiedBarButtonView",
+  "sel": "didMoveToWindow",
+  "repl": "0x2b408",
+  "orig": "0xfb9f0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28aac",
+  "cls": "SFUnifiedBarButtonView",
+  "sel": "layoutSubviews",
+  "repl": "0x2b490",
+  "orig": "0xfb9f8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28b1c",
+  "cls": "UISwitchModernVisualElement",
+  "sel": "didMoveToSuperview",
+  "repl": "0x2b554",
+  "orig": "0xfba08",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28b40",
+  "cls": "UISwitchModernVisualElement",
+  "sel": "didMoveToWindow",
+  "repl": "0x2b5ac",
+  "orig": "0xfba10",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28b64",
+  "cls": "UISwitchModernVisualElement",
+  "sel": "layoutSubviews",
+  "repl": "0x2b604",
+  "orig": "0xfba18",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28b8c",
+  "cls": "UISwitchModernVisualElement",
+  "sel": "setAlpha:",
+  "repl": "0x2b65c",
+  "orig": "0xfba20",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28bbc",
+  "cls": "UISwitch",
+  "sel": "didMoveToWindow",
+  "repl": "0x2b6e0",
+  "orig": "0xfba28",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28be0",
+  "cls": "UISwitch",
+  "sel": "layoutSubviews",
+  "repl": "0x2b738",
+  "orig": "0xfba30",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28c08",
+  "cls": "UISwitch",
+  "sel": "setOn:animated:",
+  "repl": "0x2b790",
+  "orig": "0xfba38",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28c38",
+  "cls": "_UISlideriOSVisualElement",
+  "sel": "didMoveToWindow",
+  "repl": "0x2b83c",
+  "orig": "0xfba40",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28c5c",
+  "cls": "_UISlideriOSVisualElement",
+  "sel": "layoutSubviews",
+  "repl": "0x2b918",
+  "orig": "0xfba48",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28c90",
+  "cls": "UISegmentedControl",
+  "sel": "hitTest:withEvent:",
+  "repl": "0x2b9d0",
+  "orig": "0xfba50",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28cb4",
+  "cls": "UISegmentedControl",
+  "sel": "didMoveToWindow",
+  "repl": "0x2bab4",
+  "orig": "0xfba58",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28cd8",
+  "cls": "UISegmentedControl",
+  "sel": "layoutSubviews",
+  "repl": "0x2bb0c",
+  "orig": "0xfba60",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28d00",
+  "cls": "UISegmentedControl",
+  "sel": "setSelectedSegmentIndex:",
+  "repl": "0x2bb64",
+  "orig": "0xfba68",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28d30",
+  "cls": "UISlider",
+  "sel": "didMoveToWindow",
+  "repl": "0x2bbbc",
+  "orig": "0xfba70",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28d54",
+  "cls": "UISlider",
+  "sel": "layoutSubviews",
+  "repl": "0x2bc54",
+  "orig": "0xfba78",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28d7c",
+  "cls": "UISlider",
+  "sel": "setValue:animated:",
+  "repl": "0x2bcc8",
+  "orig": "0xfba80",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28da4",
+  "cls": "UISlider",
+  "sel": "setMinimumValue:",
+  "repl": "0x2bd7c",
+  "orig": "0xfba88",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28dcc",
+  "cls": "UISlider",
+  "sel": "setMaximumValue:",
+  "repl": "0x2bdf0",
+  "orig": "0xfba90",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28df0",
+  "cls": "UISlider",
+  "sel": "setEnabled:",
+  "repl": "0x2be64",
+  "orig": "0xfba98",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28e18",
+  "cls": "UISlider",
+  "sel": "setMinimumTrackTintColor:",
+  "repl": "0x2bed8",
+  "orig": "0xfbaa0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x28e40",
+  "cls": "UISlider",
+  "sel": "setMaximumTrackTintColor:",
+  "repl": "0x2bf4c",
+  "orig": "0xfbaa8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x3889c",
+  "cls": "SBCoverSheetPanelBackgroundContainerView",
+  "sel": "didMoveToWindow",
+  "repl": "0x38ba8",
+  "orig": "0xfbb08",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x388c4",
+  "cls": "SBCoverSheetPanelBackgroundContainerView",
+  "sel": "layoutSubviews",
+  "repl": "0x38cb0",
+  "orig": "0xfbb10",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x388f8",
+  "cls": "PBUIPosterWallpaperRemoteViewController",
+  "sel": "viewDidLoad",
+  "repl": "0x38cf0",
+  "orig": "0xfbb18",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x38920",
+  "cls": "PBUIPosterWallpaperRemoteViewController",
+  "sel": "viewWillAppear:",
+  "repl": "0x38d4c",
+  "orig": "0xfbb20",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x38954",
+  "cls": "SBCoverSheetPresentationManager",
+  "sel": "_notifyDelegateWillDismiss",
+  "repl": "0x38da8",
+  "orig": "0xfbb28",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x3897c",
+  "cls": "SBCoverSheetPresentationManager",
+  "sel": "coverSheetSlidingViewControllerShouldAllowDismissal:",
+  "repl": "0x38e00",
+  "orig": "0xfbb30",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x389a4",
+  "cls": "SBCoverSheetPresentationManager",
+  "sel": "coverSheetSlidingViewControllerDidPassRubberBandThreshold:",
+  "repl": "0x38e40",
+  "orig": "0xfbb38",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x389cc",
+  "cls": "SBCoverSheetPresentationManager",
+  "sel": "_prepareForRubberBandDismissalTransitionForSlidingViewController:",
+  "repl": "0x38eb0",
+  "orig": "0xfbb40",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x389f4",
+  "cls": "SBCoverSheetPresentationManager",
+  "sel": "coverSheetSlidingViewController:prepareForPresentationTransitionForUserGesture:",
+  "repl": "0x38f20",
+  "orig": "0xfbb48",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x38a1c",
+  "cls": "SBCoverSheetPresentationManager",
+  "sel": "coverSheetSlidingViewController:prepareForDismissalTransitionForReversingTransition:forUserGesture:",
+  "repl": "0x392d8",
+  "orig": "0xfbb50",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x38a44",
+  "cls": "SBCoverSheetPresentationManager",
+  "sel": "coverSheetSlidingViewController:animationTickedWithProgress:velocity:coverSheetFrame:gestureActive:forPresentationValue:",
+  "repl": "0x39940",
+  "orig": "0xfbb58",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x38a6c",
+  "cls": "SBCoverSheetPresentationManager",
+  "sel": "coverSheetSlidingViewController:animationTickedWithProgress:coverSheetFrame:gestureActive:forPresentationValue:",
+  "repl": "0x39a58",
+  "orig": "0xfbb60",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x38a94",
+  "cls": "SBCoverSheetPresentationManager",
+  "sel": "coverSheetSlidingViewControllerDidEndTransition:",
+  "repl": "0x39b6c",
+  "orig": "0xfbb68",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x38abc",
+  "cls": "SBCoverSheetPresentationManager",
+  "sel": "coverSheetSlidingViewControllerCleanupPresentationTransition:",
+  "repl": "0x39c1c",
+  "orig": "0xfbb70",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x38ae4",
+  "cls": "SBCoverSheetPresentationManager",
+  "sel": "willUIUnlockWithPendingUnlockRequest:",
+  "repl": "0x39ccc",
+  "orig": "0xfbb78",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x38b0c",
+  "cls": "SBCoverSheetPresentationManager",
+  "sel": "coverSheetSlidingViewController:committingToEndPresented:",
+  "repl": "0x39d2c",
+  "orig": "0xfbb80",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x38b34",
+  "cls": "SBCoverSheetPresentationManager",
+  "sel": "_setCoverSheetPresented:forcePresented:animated:withCompletion:",
+  "repl": "0x3a0b0",
+  "orig": "0xfbb88",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x38b5c",
+  "cls": "SBCoverSheetPresentationManager",
+  "sel": "_setCoverSheetPresented:forcePresented:animated:options:withCompletion:",
+  "repl": "0x3a180",
+  "orig": "0xfbb90",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x3e6f0",
+  "cls": "UIView",
+  "sel": "didMoveToWindow",
+  "repl": "0x3eb9c",
+  "orig": "0xfbcc0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x40dec",
+  "cls": "MTMaterialView",
+  "sel": "didMoveToWindow",
+  "repl": "0x40e8c",
+  "orig": "0xfbd08",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x40e14",
+  "cls": "MTMaterialView",
+  "sel": "layoutSubviews",
+  "repl": "0x40fd4",
+  "orig": "0xfbd10",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x40e48",
+  "cls": "SBFolderIconImageView",
+  "sel": "prepareToCrossfadeWithFloatyFolderView:allowFolderInteraction:",
+  "repl": "0x41048",
+  "orig": "0xfbd18",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x42000",
+  "cls": "UIKBBackdropView",
+  "sel": "didMoveToWindow",
+  "repl": "0x423b0",
+  "orig": "0xfbd60",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4202c",
+  "cls": "UIKBBackdropView",
+  "sel": "layoutSubviews",
+  "repl": "0x42458",
+  "orig": "0xfbd68",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x42054",
+  "cls": "UIKBBackdropView",
+  "sel": "setFrame:",
+  "repl": "0x42498",
+  "orig": "0xfbd70",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4207c",
+  "cls": "UIKBBackdropView",
+  "sel": "setBounds:",
+  "repl": "0x424d8",
+  "orig": "0xfbd78",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x420a8",
+  "cls": "UIKBBackdropView",
+  "sel": "setHidden:",
+  "repl": "0x42518",
+  "orig": "0xfbd80",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x420d0",
+  "cls": "UIKBBackdropView",
+  "sel": "setAlpha:",
+  "repl": "0x42688",
+  "orig": "0xfbd88",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x42100",
+  "cls": "UIKBVisualEffectView",
+  "sel": "didMoveToWindow",
+  "repl": "0x426f8",
+  "orig": "0xfbd90",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x42124",
+  "cls": "UIKBVisualEffectView",
+  "sel": "layoutSubviews",
+  "repl": "0x42748",
+  "orig": "0xfbd98",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x42148",
+  "cls": "UIKBVisualEffectView",
+  "sel": "setHidden:",
+  "repl": "0x42788",
+  "orig": "0xfbda0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x42178",
+  "cls": "UIKBRenderer",
+  "sel": "renderBackgroundTraits:allowCaching:",
+  "repl": "0x4287c",
+  "orig": "0xfbda8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x421b4",
+  "cls": "UIKeyboard",
+  "sel": "layoutSubviews",
+  "repl": "0x42a64",
+  "orig": "0xfbdb0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x421dc",
+  "cls": "UIKeyboard",
+  "sel": "sizeForInterfaceOrientation:ignoreInputView:",
+  "repl": "0x42a94",
+  "orig": "0xfbdb8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x42204",
+  "cls": "UIKeyboard",
+  "sel": "intrinsicContentSize",
+  "repl": "0x42af8",
+  "orig": "0xfbdc0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x42230",
+  "cls": "UIKeyboardLayoutStar",
+  "sel": "layoutSubviews",
+  "repl": "0x42b5c",
+  "orig": "0xfbdc8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x42260",
+  "cls": "UIKBTextStyle",
+  "sel": "fontName",
+  "repl": "0x42ba0",
+  "orig": "0xfbdd0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x450d8",
+  "cls": "MTMaterialView",
+  "sel": "didMoveToWindow",
+  "repl": "0x4524c",
+  "orig": "0xfbe28",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x45104",
+  "cls": "MTMaterialView",
+  "sel": "layoutSubviews",
+  "repl": "0x452b8",
+  "orig": "0xfbe30",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x45134",
+  "cls": "UIView",
+  "sel": "setAlpha:",
+  "repl": "0x452f8",
+  "orig": "0xfbe38",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x45164",
+  "cls": "SBPasscodeNumberPadButton",
+  "sel": "didMoveToWindow",
+  "repl": "0x45394",
+  "orig": "0xfbe40",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x45188",
+  "cls": "SBPasscodeNumberPadButton",
+  "sel": "layoutSubviews",
+  "repl": "0x45408",
+  "orig": "0xfbe48",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x451b0",
+  "cls": "SBPasscodeNumberPadButton",
+  "sel": "setHighlighted:",
+  "repl": "0x45448",
+  "orig": "0xfbe50",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x451e0",
+  "cls": "CSPasscodeBackgroundView",
+  "sel": "didMoveToWindow",
+  "repl": "0x45490",
+  "orig": "0xfbe58",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x45204",
+  "cls": "CSPasscodeBackgroundView",
+  "sel": "layoutSubviews",
+  "repl": "0x454d4",
+  "orig": "0xfbe60",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x477d4",
+  "cls": "SBRingerPillView",
+  "sel": "layoutSubviews",
+  "repl": "0x47800",
+  "orig": "0xfbe78",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x47c3c",
+  "cls": "UIVisualEffectView",
+  "sel": "didMoveToWindow",
+  "repl": "0x47c80",
+  "orig": "0xfbe80",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x48738",
+  "cls": "SPUIHeaderBlurView",
+  "sel": "didMoveToWindow",
+  "repl": "0x489a8",
+  "orig": "0xfbe98",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x48764",
+  "cls": "SPUIHeaderBlurView",
+  "sel": "layoutSubviews",
+  "repl": "0x489e8",
+  "orig": "0xfbea0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4878c",
+  "cls": "SPUIHeaderBlurView",
+  "sel": "setHidden:",
+  "repl": "0x48a28",
+  "orig": "0xfbea8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x487bc",
+  "cls": "SPUITextField",
+  "sel": "didMoveToWindow",
+  "repl": "0x48a8c",
+  "orig": "0xfbeb0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x487e0",
+  "cls": "SPUITextField",
+  "sel": "layoutSubviews",
+  "repl": "0x48acc",
+  "orig": "0xfbeb8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d078",
+  "cls": "UITabBar",
+  "sel": "hitTest:withEvent:",
+  "repl": "0x4d3e4",
+  "orig": "0xfbed0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d0a0",
+  "cls": "UITabBar",
+  "sel": "pointInside:withEvent:",
+  "repl": "0x4d660",
+  "orig": "0xfbed8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d0c8",
+  "cls": "UITabBar",
+  "sel": "didMoveToWindow",
+  "repl": "0x4d704",
+  "orig": "0xfbee0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d0f4",
+  "cls": "UITabBar",
+  "sel": "layoutSubviews",
+  "repl": "0x4d784",
+  "orig": "0xfbee8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d120",
+  "cls": "UITabBar",
+  "sel": "setFrame:",
+  "repl": "0x4d9d8",
+  "orig": "0xfbef0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d148",
+  "cls": "UITabBar",
+  "sel": "sizeThatFits:",
+  "repl": "0x4db68",
+  "orig": "0xfbef8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d170",
+  "cls": "UITabBar",
+  "sel": "setItems:animated:",
+  "repl": "0x4dc5c",
+  "orig": "0xfbf00",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d198",
+  "cls": "UITabBar",
+  "sel": "setSelectedItem:",
+  "repl": "0x4dca4",
+  "orig": "0xfbf08",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d1c0",
+  "cls": "UITabBar",
+  "sel": "traitCollectionDidChange:",
+  "repl": "0x4ddc0",
+  "orig": "0xfbf10",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d1f4",
+  "cls": "UITabBarController",
+  "sel": "setViewControllers:animated:",
+  "repl": "0x4de88",
+  "orig": "0xfbf18",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d21c",
+  "cls": "UITabBarController",
+  "sel": "setSelectedIndex:",
+  "repl": "0x4e014",
+  "orig": "0xfbf20",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d244",
+  "cls": "UITabBarController",
+  "sel": "setSelectedViewController:",
+  "repl": "0x4e18c",
+  "orig": "0xfbf28",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d26c",
+  "cls": "UITabBarController",
+  "sel": "viewDidAppear:",
+  "repl": "0x4e31c",
+  "orig": "0xfbf30",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d294",
+  "cls": "UITabBarController",
+  "sel": "tabBar:didSelectItem:",
+  "repl": "0x4e514",
+  "orig": "0xfbf38",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d2c4",
+  "cls": "UITabBarButton",
+  "sel": "setFrame:",
+  "repl": "0x4e93c",
+  "orig": "0xfbf40",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d2e8",
+  "cls": "UITabBarButton",
+  "sel": "layoutSubviews",
+  "repl": "0x4f164",
+  "orig": "0xfbf48",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d310",
+  "cls": "UITabBarButton",
+  "sel": "beginTrackingWithTouch:withEvent:",
+  "repl": "0x4f1ec",
+  "orig": "0xfbf50",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d338",
+  "cls": "UITabBarButton",
+  "sel": "continueTrackingWithTouch:withEvent:",
+  "repl": "0x4feec",
+  "orig": "0xfbf58",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d360",
+  "cls": "UITabBarButton",
+  "sel": "endTrackingWithTouch:withEvent:",
+  "repl": "0x50410",
+  "orig": "0xfbf60",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d388",
+  "cls": "UITabBarButton",
+  "sel": "cancelTrackingWithEvent:",
+  "repl": "0x521dc",
+  "orig": "0xfbf68",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x4d3b4",
+  "cls": "PXCuratedLibraryZoomLevelControl",
+  "sel": "layoutSubviews",
+  "repl": "0x5223c",
+  "orig": "0xfbf70",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5c580",
+  "cls": "SBElasticSliderView",
+  "sel": "didMoveToWindow",
+  "repl": "0x5c6a4",
+  "orig": "0xfbff8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5c5a8",
+  "cls": "SBElasticSliderView",
+  "sel": "layoutSubviews",
+  "repl": "0x5c720",
+  "orig": "0xfc000",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5c60c",
+  "cls": "SBElasticSliderMaterialWrapperView",
+  "sel": "initWithFrame:",
+  "repl": "0x5c7a0",
+  "orig": "0xfc010",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5c634",
+  "cls": "SBElasticSliderMaterialWrapperView",
+  "sel": "initWithSliderView:",
+  "repl": "0x5c7dc",
+  "orig": "0xfc018",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5c65c",
+  "cls": "SBElasticSliderMaterialWrapperView",
+  "sel": "layoutSubviews",
+  "repl": "0x5c818",
+  "orig": "0xfc020",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5c684",
+  "cls": "SBElasticSliderMaterialWrapperView",
+  "sel": "_setContinuousCornerRadius:",
+  "repl": "0x5c858",
+  "orig": "0xfc028",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5ee8c",
+  "cls": "MTMaterialView",
+  "sel": "didMoveToWindow",
+  "repl": "0x5f238",
+  "orig": "0xfc040",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5eeb8",
+  "cls": "MTMaterialView",
+  "sel": "layoutSubviews",
+  "repl": "0x5f2e8",
+  "orig": "0xfc048",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5eee0",
+  "cls": "MTMaterialView",
+  "sel": "setHidden:",
+  "repl": "0x5f364",
+  "orig": "0xfc050",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5ef18",
+  "cls": "CHUISAvocadoHostViewController",
+  "sel": "_updateBackgroundMaterialAndColor",
+  "repl": "0x5f3f8",
+  "orig": "0xfc058",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5ef40",
+  "cls": "CHUISAvocadoHostViewController",
+  "sel": "screenshotManager",
+  "repl": "0x5f49c",
+  "orig": "0xfc060",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5ef70",
+  "cls": "CHUISWidgetHostViewController",
+  "sel": "_updateBackgroundMaterialAndColor",
+  "repl": "0x5f540",
+  "orig": "0xfc068",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5ef98",
+  "cls": "CHUISWidgetHostViewController",
+  "sel": "_updatePersistedSnapshotContent",
+  "repl": "0x5f5e4",
+  "orig": "0xfc070",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5efc0",
+  "cls": "CHUISWidgetHostViewController",
+  "sel": "_updatePersistedSnapshotContentIfNecessary",
+  "repl": "0x5f688",
+  "orig": "0xfc078",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5efe8",
+  "cls": "CHUISWidgetHostViewController",
+  "sel": "_snapshotImageFromURL:",
+  "repl": "0x5f72c",
+  "orig": "0xfc080",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5f018",
+  "cls": "BSUIScrollView",
+  "sel": "didMoveToWindow",
+  "repl": "0x5f7f4",
+  "orig": "0xfc088",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5f03c",
+  "cls": "BSUIScrollView",
+  "sel": "layoutSubviews",
+  "repl": "0x5f890",
+  "orig": "0xfc090",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5f100",
+  "cls": "WGWidgetPlatterView",
+  "sel": "didMoveToWindow",
+  "repl": "0x5f8f0",
+  "orig": "0xfc0a8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5f124",
+  "cls": "WGWidgetPlatterView",
+  "sel": "layoutSubviews",
+  "repl": "0x5f940",
+  "orig": "0xfc0b0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x5f1b0",
+  "cls": "CHUISWidgetHostViewControllerView",
+  "sel": "didMoveToWindow",
+  "repl": "0x60420",
+  "orig": "0xfc0c8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x5f1d4",
+  "cls": "CHUISWidgetHostViewControllerView",
+  "sel": "layoutSubviews",
+  "repl": "0x60470",
+  "orig": "0xfc0d0",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x5f200",
+  "cls": "SBIconListView",
+  "sel": "layoutSubviews",
+  "repl": "0x604b0",
+  "orig": "0xfc0d8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x78840",
+  "cls": "CSCoverSheetViewController",
+  "sel": "viewDidLoad",
+  "repl": "0x789e4",
+  "orig": "0xfc128",
+  "clock": true,
+  "evidence": [
+   "<classref>",
+   "LGClockSavedDockCoordinator"
+  ],
+  "band": true
+ },
+ {
+  "site": "0x78868",
+  "cls": "CSCoverSheetViewController",
+  "sel": "_updateComplicationsContainerView",
+  "repl": "0x78a60",
+  "orig": "0xfc130",
+  "clock": true,
+  "evidence": [
+   "<classref>",
+   "LGClockSavedDockCoordinator"
+  ],
+  "band": true
+ },
+ {
+  "site": "0x78890",
+  "cls": "CSCoverSheetViewController",
+  "sel": "listMinY",
+  "repl": "0x78b00",
+  "orig": "0xfc138",
+  "clock": true,
+  "evidence": [
+   "<classref>",
+   "LGClockSavedDockCoordinator"
+  ],
+  "band": true
+ },
+ {
+  "site": "0x788c4",
+  "cls": "CSCoverSheetView",
+  "sel": "layoutSubviews",
+  "repl": "0x78bb4",
+  "orig": "0xfc140",
+  "clock": true,
+  "evidence": [
+   "<classref>",
+   "LGClockSavedDockCoordinator"
+  ],
+  "band": true
+ },
+ {
+  "site": "0x788ec",
+  "cls": "CSCoverSheetView",
+  "sel": "_layoutDateView",
+  "repl": "0x78c14",
+  "orig": "0xfc148",
+  "clock": true,
+  "evidence": [
+   "<classref>",
+   "LGClockSavedDockCoordinator"
+  ],
+  "band": true
+ },
+ {
+  "site": "0x7891c",
+  "cls": "CSComplicationManager",
+  "sel": "_updateComplicationsForActivePosterConfiguration",
+  "repl": "0x78c74",
+  "orig": "0xfc150",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x78950",
+  "cls": "CSProminentDisplayViewController",
+  "sel": "_updateViewColors",
+  "repl": "0x78d14",
+  "orig": "0xfc158",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x78978",
+  "cls": "CSProminentDisplayViewController",
+  "sel": "setVibrancyContentType:",
+  "repl": "0x78d5c",
+  "orig": "0xfc160",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x789a0",
+  "cls": "CSProminentDisplayViewController",
+  "sel": "interactiveTransition:didUpdate:",
+  "repl": "0x78da4",
+  "orig": "0xfc168",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x79268",
+  "cls": "FBSSceneSettings",
+  "sel": "pr_isDepthEffectDisallowed",
+  "repl": "0x792b0",
+  "orig": "0xfc1a8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7967c",
+  "cls": "PosterBoard.LockScreenPosterCollectionViewCell",
+  "sel": "layoutSubviews",
+  "repl": "0x796c0",
+  "orig": "0xfc1c0",
+  "clock": true,
+  "evidence": [
+   "<classref>",
+   "LGClockSavedPosterLayout",
+   "caller NSClassFromString dual-branch"
+  ],
+  "band": true,
+  "dynamic": true,
+  "fallback": "_TtC11PosterBoard34LockScreenPosterCollectionViewCell"
+ },
+ {
+  "site": "0x79788",
+  "cls": "CSProminentLayoutController",
+  "sel": "_frameForElement:withBoundingRect:variant:",
+  "repl": "0x797d0",
+  "orig": "0xfc1d0",
+  "clock": true,
+  "evidence": [
+   "<classref>",
+   "LGClockSavedPosterLayout"
+  ],
+  "band": true
+ },
+ {
+  "site": "0x79a14",
+  "cls": "FBSSceneSettings",
+  "sel": "pr_isComplicationRowConfigured",
+  "repl": "0x79b20",
+  "orig": "0xfc1e8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x79a44",
+  "cls": "PRPosterEnvironmentImpl",
+  "sel": "contentCutoutBounds",
+  "repl": "0x79b78",
+  "orig": "0xfc1f0",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x79a68",
+  "cls": "PRPosterEnvironmentImpl",
+  "sel": "floatingObscurableBounds",
+  "repl": "0x79be4",
+  "orig": "0xfc1f8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x79a8c",
+  "cls": "_TtC11AegirPoster24AegirRenderingController",
+  "sel": "renderer:didInitializeWithEnvironment:",
+  "repl": "0x79c50",
+  "orig": "0xfc200",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x79ab0",
+  "cls": "_TtC11AegirPoster24AegirRenderingController",
+  "sel": "renderer:didUpdateEnvironment:withTransition:",
+  "repl": "0x79cf0",
+  "orig": "0xfc208",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x79ad4",
+  "cls": "_TtC11AegirPoster24AegirRenderingController",
+  "sel": "rendererDidInvalidate:",
+  "repl": "0x79dac",
+  "orig": "0xfc210",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a054",
+  "cls": "MediaRemoteUI.CoverSheetBackgroundViewController",
+  "sel": "setArtworkVisible:",
+  "repl": "0x7b498",
+  "orig": "0xfc218",
+  "clock": false,
+  "evidence": [
+   "NSClassFromString @0x7a004"
+  ],
+  "band": true,
+  "dynamic": true
+ },
+ {
+  "site": "0x7a084",
+  "cls": "MediaRemoteUI.CoverSheetBackgroundViewController",
+  "sel": "dealloc",
+  "repl": "0x7b4d8",
+  "orig": "0xfc220",
+  "clock": false,
+  "evidence": [
+   "sel_registerName(\"dealloc\") @0x7a060"
+  ],
+  "band": true,
+  "dynamic": true
+ },
+ {
+  "site": "0x7a1ec",
+  "cls": "PosterBoard.LockScreenPosterCollectionViewCell",
+  "sel": "descriptorsDidChangeForDescriptorProvider:",
+  "repl": "0x7bf30",
+  "orig": "0xfc240",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a220",
+  "cls": "PREditingSceneViewController",
+  "sel": "setFocusedElement:",
+  "repl": "0x7bfa4",
+  "orig": "0xfc248",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a248",
+  "cls": "PREditingSceneViewController",
+  "sel": "_presentComplicationGallery",
+  "repl": "0x7c044",
+  "orig": "0xfc250",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a270",
+  "cls": "PREditingSceneViewController",
+  "sel": "_shouldAllowAddComplicationsTapGesture",
+  "repl": "0x7c0d8",
+  "orig": "0xfc258",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a294",
+  "cls": "PREditingSceneViewController",
+  "sel": "_shouldAllowAddComplicationsTapGestureForLocation:",
+  "repl": "0x7c150",
+  "orig": "0xfc260",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a2c0",
+  "cls": "PREditingSceneViewController",
+  "sel": "viewDidLayoutSubviews",
+  "repl": "0x7c1dc",
+  "orig": "0xfc268",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a2f4",
+  "cls": "PRGraphicComplicationContainerViewController",
+  "sel": "setFocused:animationSettings:",
+  "repl": "0x7c22c",
+  "orig": "0xfc270",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a31c",
+  "cls": "PRGraphicComplicationContainerViewController",
+  "sel": "_tapGestureRecognized:",
+  "repl": "0x7c534",
+  "orig": "0xfc278",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a348",
+  "cls": "PRComplicationContainerViewController",
+  "sel": "viewDidLayoutSubviews",
+  "repl": "0x7c6a8",
+  "orig": "0xfc280",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a5a8",
+  "cls": "CSProminentSubtitleDateView",
+  "sel": "layoutSubviews",
+  "repl": "0x7c838",
+  "orig": "0xfc290",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a5d8",
+  "cls": "CSProminentTimeView",
+  "sel": "layoutSubviews",
+  "repl": "0x7c878",
+  "orig": "0xfc298",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a604",
+  "cls": "CSProminentTimeView",
+  "sel": "setAlpha:",
+  "repl": "0x7c8cc",
+  "orig": "0xfc2a0",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a630",
+  "cls": "CSProminentTimeView",
+  "sel": "setHidden:",
+  "repl": "0x7c980",
+  "orig": "0xfc2a8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a65c",
+  "cls": "CSProminentTimeView",
+  "sel": "didMoveToWindow",
+  "repl": "0x7ca34",
+  "orig": "0xfc2b0",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a688",
+  "cls": "CSProminentTimeView",
+  "sel": "setDate:",
+  "repl": "0x7cb34",
+  "orig": "0xfc2b8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a6b8",
+  "cls": "SBFLockScreenDateView",
+  "sel": "didMoveToWindow",
+  "repl": "0x7cb74",
+  "orig": "0xfc2c0",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a6dc",
+  "cls": "SBFLockScreenDateView",
+  "sel": "layoutSubviews",
+  "repl": "0x7cbc4",
+  "orig": "0xfc2c8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a700",
+  "cls": "SBFLockScreenDateView",
+  "sel": "setDate:",
+  "repl": "0x7cc14",
+  "orig": "0xfc2d0",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a72c",
+  "cls": "SBFLockScreenDateSubtitleDateView",
+  "sel": "layoutSubviews",
+  "repl": "0x7cc6c",
+  "orig": "0xfc2d8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a75c",
+  "cls": "NCNotificationListView",
+  "sel": "layoutSubviews",
+  "repl": "0x7ccd0",
+  "orig": "0xfc2e0",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a784",
+  "cls": "NCNotificationListView",
+  "sel": "setContentOffset:",
+  "repl": "0x7cd24",
+  "orig": "0xfc2e8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a7b0",
+  "cls": "CSScrollView",
+  "sel": "layoutSubviews",
+  "repl": "0x7cd54",
+  "orig": "0xfc2f0",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a7e0",
+  "cls": "NCNotificationListHeaderTitleView",
+  "sel": "didMoveToWindow",
+  "repl": "0x7cda4",
+  "orig": "0xfc2f8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a804",
+  "cls": "NCNotificationListHeaderTitleView",
+  "sel": "layoutSubviews",
+  "repl": "0x7cdd4",
+  "orig": "0xfc300",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a834",
+  "cls": "NCNotificationListSectionRevealHintView",
+  "sel": "didMoveToWindow",
+  "repl": "0x7ce04",
+  "orig": "0xfc308",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a858",
+  "cls": "NCNotificationListSectionRevealHintView",
+  "sel": "layoutSubviews",
+  "repl": "0x7ce34",
+  "orig": "0xfc310",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7a9fc",
+  "cls": "PREditingFontAndColorPickerViewController",
+  "sel": "viewDidLayoutSubviews",
+  "repl": "0x7d048",
+  "orig": "0xfc318",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7aa24",
+  "cls": "PREditingFontAndColorPickerViewController",
+  "sel": "desiredDetent",
+  "repl": "0x7d134",
+  "orig": "0xfc320",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7aa54",
+  "cls": "BSUIVibrancyView",
+  "sel": "setConfiguration:",
+  "repl": "0x7d308",
+  "orig": "0xfc328",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7aa88",
+  "cls": "UILabel",
+  "sel": "setTextColor:",
+  "repl": "0x7d3d0",
+  "orig": "0xfc330",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7aab0",
+  "cls": "UILabel",
+  "sel": "setAttributedText:",
+  "repl": "0x7d500",
+  "orig": "0xfc338",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7aadc",
+  "cls": "UILabel",
+  "sel": "setFrame:",
+  "repl": "0x7d630",
+  "orig": "0xfc340",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7ab08",
+  "cls": "UILabel",
+  "sel": "setCenter:",
+  "repl": "0x7d6e0",
+  "orig": "0xfc348",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7ab3c",
+  "cls": "PRMutablePosterConfiguration",
+  "sel": "storeUserInfo:error:",
+  "repl": "0x7d774",
+  "orig": "0xfc350",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7ab64",
+  "cls": "PRMutablePosterConfiguration",
+  "sel": "storeConfiguredProperties:error:",
+  "repl": "0x7d990",
+  "orig": "0xfc358",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7ab94",
+  "cls": "PREditingReticleView",
+  "sel": "setAlpha:",
+  "repl": "0x7db10",
+  "orig": "0xfc360",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7abb8",
+  "cls": "PREditingReticleView",
+  "sel": "setHidden:",
+  "repl": "0x7db80",
+  "orig": "0xfc368",
+  "clock": false,
+  "evidence": [
+   "objc_getClass(\"PREditingReticleView\") @0x7ab70",
+   "sel=[sp+0x58]=slot 0xf76d0"
+  ],
+  "band": true,
+  "dynamic": true
+ },
+ {
+  "site": "0x7abdc",
+  "cls": "PREditingReticleView",
+  "sel": "setFrame:",
+  "repl": "0x7dbe8",
+  "orig": "0xfc370",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7ac08",
+  "cls": "PREditingReticleView",
+  "sel": "setBounds:",
+  "repl": "0x7dca0",
+  "orig": "0xfc378",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7ac2c",
+  "cls": "PREditingReticleView",
+  "sel": "setCenter:",
+  "repl": "0x7dd50",
+  "orig": "0xfc380",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7ac50",
+  "cls": "PREditingReticleView",
+  "sel": "layoutSubviews",
+  "repl": "0x7ddf8",
+  "orig": "0xfc388",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7ac80",
+  "cls": "BSUIVibrancyEffectView",
+  "sel": "setFrame:",
+  "repl": "0x7df48",
+  "orig": "0xfc390",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7aca4",
+  "cls": "BSUIVibrancyEffectView",
+  "sel": "setBounds:",
+  "repl": "0x7e050",
+  "orig": "0xfc398",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7acc8",
+  "cls": "BSUIVibrancyEffectView",
+  "sel": "setCenter:",
+  "repl": "0x7e138",
+  "orig": "0xfc3a0",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7acfc",
+  "cls": "PREditorRootViewController",
+  "sel": "setPresentingModalViewController:",
+  "repl": "0x7e1e0",
+  "orig": "0xfc3a8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7ad24",
+  "cls": "PREditorRootViewController",
+  "sel": "setFocusedComplicationElement:",
+  "repl": "0x7e274",
+  "orig": "0xfc3b0",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7ad54",
+  "cls": "PREditorCombinedRootViewController",
+  "sel": "viewDidLayoutSubviews",
+  "repl": "0x7e308",
+  "orig": "0xfc3b8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7ad80",
+  "cls": "PREditorCombinedRootViewController",
+  "sel": "updateReticlesIfNeeded",
+  "repl": "0x7e34c",
+  "orig": "0xfc3c0",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7adb0",
+  "cls": "PREditorSeparatedRootViewController",
+  "sel": "viewDidLayoutSubviews",
+  "repl": "0x7e390",
+  "orig": "0xfc3c8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7add4",
+  "cls": "PREditorSeparatedRootViewController",
+  "sel": "updateReticlesIfNeeded",
+  "repl": "0x7e3d4",
+  "orig": "0xfc3d0",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7aef8",
+  "cls": "PBUIPosterViewController",
+  "sel": "scene:willUpdateSettings:withTransitionContext:",
+  "repl": "0x7956c",
+  "orig": "0xfc1b8",
+  "clock": true,
+  "evidence": [
+   "<classref>",
+   "LGClockSavedPosterLayout"
+  ],
+  "band": true
+ },
+ {
+  "site": "0x7af80",
+  "cls": "PBUIPosterViewController",
+  "sel": "viewDidLoad",
+  "repl": "0x7e6ec",
+  "orig": "0xfc3d8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7afa8",
+  "cls": "PBUIPosterViewController",
+  "sel": "updateConfiguration:",
+  "repl": "0x7e754",
+  "orig": "0xfc3e0",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7aff0",
+  "cls": "CSCombinedListViewController",
+  "sel": "scrollViewDidScroll:",
+  "repl": "0x7e8a4",
+  "orig": "0xfc3e8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7b018",
+  "cls": "CSCombinedListViewController",
+  "sel": "_listViewDefaultContentInsets",
+  "repl": "0x7e98c",
+  "orig": "0xfc3f0",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7b040",
+  "cls": "CSCombinedListViewController",
+  "sel": "viewDidLayoutSubviews",
+  "repl": "0x7e9f0",
+  "orig": "0xfc3f8",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7b070",
+  "cls": "SBCoverSheetWindow",
+  "sel": "setHidden:",
+  "repl": "0x7ea64",
+  "orig": "0xfc400",
+  "clock": false,
+  "evidence": [
+   "objc_getClass(\"SBCoverSheetWindow\") @0x7b04c",
+   "sel=[sp+0x58]=slot 0xf76d0"
+  ],
+  "band": true,
+  "dynamic": true
+ },
+ {
+  "site": "0x7b094",
+  "cls": "SBCoverSheetWindow",
+  "sel": "setAlpha:",
+  "repl": "0x7eaf0",
+  "orig": "0xfc408",
+  "clock": false,
+  "evidence": [
+   "objc_getClass(\"SBCoverSheetWindow\") @0x7b04c",
+   "sel=x28=slot 0xf7138"
+  ],
+  "band": true,
+  "dynamic": true
+ },
+ {
+  "site": "0x7b0c4",
+  "cls": "NCNotificationListView",
+  "sel": "contentOffset",
+  "repl": "0x7eb60",
+  "orig": "0xfc410",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x7b2e0",
+  "cls": "NCNotificationStructuredListView",
+  "sel": "layoutSubviews",
+  "repl": "0x78f48",
+  "orig": "0xfc180",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7b370",
+  "cls": "CSWidgetGridViewController",
+  "sel": "setComplicationDescriptors:iconLayout:",
+  "repl": "0x790d0",
+  "orig": "0xfc190",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x7b3fc",
+  "cls": "CSCombinedListViewController",
+  "sel": "notificationStructuredListViewControllerRequestsEdgeInsetsForOverlayFooterView:",
+  "repl": "0x79160",
+  "orig": "0xfc198",
+  "clock": false,
+  "evidence": null,
+  "band": true
+ },
+ {
+  "site": "0x9dd58",
+  "cls": "MTMaterialView",
+  "sel": "didMoveToWindow",
+  "repl": "0x9de3c",
+  "orig": "0xfc5a0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x9dd80",
+  "cls": "MTMaterialView",
+  "sel": "layoutSubviews",
+  "repl": "0x9de7c",
+  "orig": "0xfc5a8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x9dda8",
+  "cls": "MTMaterialView",
+  "sel": "setHidden:",
+  "repl": "0x9debc",
+  "orig": "0xfc5b0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x9ddd0",
+  "cls": "MTMaterialView",
+  "sel": "setFrame:",
+  "repl": "0x9df1c",
+  "orig": "0xfc5b8",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ },
+ {
+  "site": "0x9ddf8",
+  "cls": "MTMaterialView",
+  "sel": "setBounds:",
+  "repl": "0x9df64",
+  "orig": "0xfc5c0",
+  "clock": false,
+  "evidence": null,
+  "band": false
+ }
+]
