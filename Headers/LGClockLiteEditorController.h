@@ -2,6 +2,8 @@
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
 #import "LGClockExternal.h"
+#import "LGClockLiteState.h"
+#import "LGClockResizeHandle.h"
 
 @interface LGClockLiteEditorController : UIViewController
 {

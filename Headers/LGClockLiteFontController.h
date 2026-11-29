@@ -1,6 +1,8 @@
 // LGClockLiteFontController — reconstructed from binary metadata (instanceSize=32)
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
+#import "LGClockLiteState.h"
+#import "LGClockFontPanel.h"
 
 @interface LGClockLiteFontController : UIViewController
 {

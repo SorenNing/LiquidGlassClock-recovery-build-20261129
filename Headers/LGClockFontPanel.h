@@ -1,6 +1,9 @@
 // LGClockFontPanel — reconstructed from binary metadata (instanceSize=120)
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
+#import "LGClockEditorState.h"
+#import "LGClockLiteState.h"
+#import "LGClockExternal.h"
 
 @interface LGClockFontPanel : NSObject
 {

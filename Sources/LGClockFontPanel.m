@@ -2,6 +2,12 @@
 #import "LGClockFontPanel.h"
 #import "LGClockSupport.h"
 
+@interface UIViewController (LGClockFontPanelPrivate)
+- (UIView *)modeContainer;
+- (CGFloat)estimatedHeight;
+- (void)updateDetents;
+@end
+
 @implementation LGClockFontPanel
 // original IMP 0x6c4b4
 - (instancetype)initWithPicker:(id)picker {
