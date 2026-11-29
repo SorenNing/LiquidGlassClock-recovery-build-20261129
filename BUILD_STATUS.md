@@ -1,5 +1,13 @@
 # Build status — 2026-11-29
 
+## Device regression — prior experimental package withdrawn
+
+User reports immediate black screen after installing 0.1.3~experimental1, and normal desktop after uninstall. Do not reinstall or distribute that build. No matching recent SpringBoard crash report was found in the inspected CrashReporter listing, so an exact faulting instruction is NOT established.
+
+Confirmed source defects: generated hooks used guessed object parameters for geometry and other unknown arguments; all 84 recovered sites were installed even if rendering was disabled; global UILabel callbacks reached refresh forwarding; controller `view` access could load views during callbacks; the renderer-readiness gate happened after private filter/view allocation. These are credible crash/hang paths, not proven identification of the observed black-screen instruction.
+
+0.1.4~recovery1 is internal containment, not a feature repair release. Production hook installation and private view initialization are disabled before preference I/O. Only two no-argument void date-view methods remain as prospective candidates, each requiring actual runtime ABI validation and duplicate-install protection. Unknown geometry/setter/dealloc/global hooks are removed from the generated entry. Repaint forwarding uses main-thread/reentrancy gates and `viewIfLoaded`. Original metadata remains evidence, not enabled runtime coverage. This branch must not be advertised as working glass clock or device-validated.
+
 ## Latest successful experimental native build
 
 - Run `46214822658`, attempt 1: success, both arm64 and arm64e. Input commit `c0e0c1b19912f34144f1ca0c9db2767db16a81c5`.

@@ -1,0 +1,19 @@
+{
+  "mode": "black-screen-containment",
+  "production_hooks_enabled": false,
+  "candidate_methods": [
+    {
+      "class": "SBFLockScreenDateView",
+      "selector": "layoutSubviews",
+      "abi": "void(id, SEL)"
+    },
+    {
+      "class": "CSProminentTimeView",
+      "selector": "layoutSubviews",
+      "abi": "void(id, SEL)"
+    }
+  ],
+  "recovered_sites": 84,
+  "deferred_sites": 82,
+  "reason": "Original argument ABI and renderer initialization are not sufficiently verified for production."
+}

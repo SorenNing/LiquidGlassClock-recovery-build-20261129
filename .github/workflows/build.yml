@@ -18,6 +18,11 @@ jobs:
         run: |
           python3 Meta/verify.py
           python3 Meta/verify_hooks.py
+      - name: Test hook ABI and duplicate-install handling on native runtime
+        run: |
+          mkdir -p build/tests
+          xcrun --sdk macosx clang -fobjc-arc -fblocks -Wall -Wextra -Wno-unused-parameter -IHeaders tests/hook_installer_test.m Sources/LGClockHookInstaller.m -framework Foundation -framework CoreGraphics -o build/tests/hook-installer-test
+          build/tests/hook-installer-test
       - name: Build and verify signed arm64 and arm64e packages
         run: python3 tools/build_native.py
       - name: Preserve diagnostic receipts

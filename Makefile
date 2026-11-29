@@ -7,6 +7,7 @@ include $(THEOS)/makefiles/common.mk
 TWEAK_NAME = LiquidGlassClock
 
 LiquidGlassClock_FILES = Tweak.xm \
+    Sources/LGClockHookInstaller.m \
     Sources/LGClockBaseBackdrop.m \
     Sources/LGClockBaseBlur.m \
     Sources/LGClockBaseButton.m \

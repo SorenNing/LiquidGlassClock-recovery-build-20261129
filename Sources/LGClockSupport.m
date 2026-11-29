@@ -1,5 +1,6 @@
 // LGClockSupport.m
 #import "LGClockSupport.h"
+#import "LGClockStartupPolicy.h"
 #import "LGClockGlassView.h"
 #import "LGClockEditorState.h"
 #import <objc/runtime.h>
@@ -347,26 +348,20 @@ void LGUnregisterClockView(id view) {
 }
 
 void LGClockHookDidFire(NSString *className, NSString *selectorName, id receiver) {
+    static __thread BOOL refreshing;
+    if (!LGClockProductionHooksAllowed() || !NSThread.isMainThread || refreshing) return;
     if (!receiver || !LG_globalEnabled()) return;
-
     UIView *host = nil;
-    if ([receiver isKindOfClass:[UIView class]]) {
-        host = (UIView *)receiver;
-    } else if ([receiver respondsToSelector:@selector(view)]) {
-        host = [receiver view];
-    }
+    if ([receiver isKindOfClass:UIView.class]) host = (UIView *)receiver;
+    else if ([receiver isKindOfClass:UIViewController.class]) host = [(UIViewController *)receiver viewIfLoaded];
     if (!host) return;
-
-    // Only repaint content — never schedule layout from here, otherwise the
-    // layoutSubviews hooks would ping-pong with the clock's own pass.
-    for (id v in [LGAllClockViews() allObjects]) {
-        UIView *clock = (UIView *)v;
-        if (clock == host || [clock isDescendantOfView:host] || [host isDescendantOfView:clock]) {
-            if ([clock respondsToSelector:@selector(refreshAppearance)]) {
-                [(LGClockGlassView *)clock refreshAppearance];
-            }
+    refreshing = YES;
+    @try {
+        for (LGClockGlassView *clock in [LGAllClockViews() allObjects]) {
+            if (clock == host || [clock isDescendantOfView:host] || [host isDescendantOfView:clock])
+                [clock refreshAppearance];
         }
-    }
+    } @finally { refreshing = NO; }
 }
 
 #pragma mark - lite editor shared state
