@@ -38,8 +38,8 @@
 - (void)refreshVisibleRectForList:(UIScrollView *)listView container:(UIView *)container structuredListViewController:(id)structured;
 - (CSCoverSheetViewController *)coverSheetViewController;
 - (void)setCoverSheetViewController:(CSCoverSheetViewController *)value;
-- (<LGClockSavedNotificationListDock> *)dock;
-- (void)setDock:(<LGClockSavedNotificationListDock> *)value;
+- (id<LGClockSavedNotificationListDock>)dock;
+- (void)setDock:(id<LGClockSavedNotificationListDock>)value;
 - (UIView *)adjustedListView;
 - (void)setAdjustedListView:(UIView *)value;
 - (UIEdgeInsets)originalInsets;
