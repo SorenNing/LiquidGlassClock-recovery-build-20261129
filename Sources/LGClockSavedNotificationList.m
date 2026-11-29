@@ -269,11 +269,11 @@ structuredListViewController:structured];
     _coverSheetViewController = value;
 }
 // original IMP 0x74290
-- (<LGClockSavedNotificationListDock> *)dock {
+- (id<LGClockSavedNotificationListDock>)dock {
     return _dock;
 }
 // original IMP 0x742bc
-- (void)setDock:(<LGClockSavedNotificationListDock> *)value {
+- (void)setDock:(id<LGClockSavedNotificationListDock>)value {
     _dock = value;
 }
 // original IMP 0x742c8
