@@ -135,6 +135,7 @@ static void cache_contract(void) {
     size_t top=0,bottom=0;
     for (uint32_t y=0;y<a.height;++y) for (uint32_t x=0;x<a.width;++x)
         if (a.distance[(size_t)y*a.width+x]<0) { if (y<a.height/2) ++top; else ++bottom; }
+    fprintf(stderr,"orientation top=%zu bottom=%zu\\n",top,bottom);
     assert(top>100 && bottom==0); /* raw row zero really is top, not a double flip */
     NSUInteger measurements=label.measurements;
     assert(LACClockGetSDFForView(view,2,0,&b));
