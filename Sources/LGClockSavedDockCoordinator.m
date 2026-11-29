@@ -3,6 +3,12 @@
 #import "LGClockSupport.h"
 #import <QuartzCore/QuartzCore.h>
 #import <notify.h>
+#import <objc/runtime.h>
+
+@interface NSObject (LGClockSavedDockPrivate)
+- (void)setDepthEffectEnabled:(BOOL)enabled;
+- (CGFloat)contentAlpha;
+@end
 
 @implementation LGClockSavedDockCoordinator
 // original IMP 0x746a0
