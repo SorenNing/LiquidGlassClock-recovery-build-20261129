@@ -33,6 +33,7 @@
     UIColor * _clockColor; // +0xd0 (@"UIColor")
 }
 @property (nonatomic) BOOL fieldReady; // [TB,R,N]
+@property (nonatomic, readonly) BOOL clockRendererReady;
 @property (nonatomic) UIColor * clockColor; // [T@"UIColor",&,N,V_clockColor]
 - (instancetype)initWithFrame:(CGRect)frame;
 - (float)ensureFieldOwnership;

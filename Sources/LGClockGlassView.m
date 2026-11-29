@@ -4,9 +4,11 @@
 // Assembly/LGClockGlassView.asm.
 
 #import "LGClockGlassView.h"
+#import "LGClockRefractionView.h"
 #import "LGClockSupport.h"
 #import <QuartzCore/QuartzCore.h>
 #import <objc/runtime.h>
+#import <mach/mach_time.h>
 
 @implementation LGClockGlassView
 
@@ -57,19 +59,17 @@
     _editor = !isSpringBoard;
     _posterSlot = -1;
 
-    if (isSpringBoard) {
-        // free poster slot allocation (loop at 0x8c490..0x8c4b8)
-        _posterSlot = LGClockAllocatePosterSlot();
-    }
+    // Original 0x8c48c allocates slots in PosterBoard only, not SpringBoard.
+    BOOL isPosterBoard = [NSBundle.mainBundle.bundleIdentifier isEqualToString:@"com.apple.PosterBoard"];
+    if (isPosterBoard) _posterSlot = LGClockAllocatePosterSlot();
 
-    NSString *groupName = isSpringBoard ? @"dylv.liquidass.clock"
-                                        : @"dylv.liquidass.clock.preview";
+    NSString *filterType = _editor ? @"dylv.liquidglass.clockeditor" : @"dylv.liquidglass.clock";
     if (_posterSlot >= 0) {
-        groupName = [groupName stringByAppendingFormat:@".%ld", (long)_posterSlot];
+        filterType = [filterType stringByAppendingFormat:@".poster%ld", (long)_posterSlot];
     }
 
-    _glass = [[NSClassFromString(@"LGLiveBackdropView") alloc]
-              initWithFrame:bounds groupName:groupName filterType:0];
+    // Original 0x8c518 uses LGClockRefractionView, nil groupName, clock filter type.
+    _glass = [[LGClockRefractionView alloc] initWithFrame:bounds groupName:nil filterType:filterType];
     if ([_glass respondsToSelector:@selector(setLgNativeBlurRadiusOverride:)]) {
         [_glass setLgNativeBlurRadiusOverride:@(kLGClockGlassBlurRadius)];
     }
@@ -184,6 +184,10 @@
     [_blur applyFilters];
     [_glass applyFilters];
     return (float)radius;
+}
+
+- (BOOL)clockRendererReady {
+    return _glass.lgFilterAttached && _glyphMask.path != NULL && self.fieldReady;
 }
 
 // original IMP 0x8ddb0

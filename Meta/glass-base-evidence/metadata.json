@@ -1,0 +1,1594 @@
+{
+  "LGBlurView": {
+    "name": "LGBlurView",
+    "superclass": "UIView",
+    "va": 1025776,
+    "istart": 8,
+    "isize": 64,
+    "methods": [
+      {
+        "name": "initWithFrame:blurRadius:",
+        "types": "q16@0:8",
+        "imp": 607548,
+        "rel": true
+      },
+      {
+        "name": "setCornerRadius:",
+        "types": "d16@0:8",
+        "imp": 607876,
+        "rel": true
+      },
+      {
+        "name": "didMoveToWindow",
+        "types": "v16@0:8",
+        "imp": 608068,
+        "rel": true
+      },
+      {
+        "name": "layoutSubviews",
+        "types": "v16@0:8",
+        "imp": 608144,
+        "rel": true
+      },
+      {
+        "name": "setBlurRadius:",
+        "types": "d16@0:8",
+        "imp": 608220,
+        "rel": true
+      },
+      {
+        "name": "setFollowsSurfaceLiquidity:",
+        "types": "B16@0:8",
+        "imp": 608264,
+        "rel": true
+      },
+      {
+        "name": "applyFilters",
+        "types": "v16@0:8",
+        "imp": 608296,
+        "rel": true
+      },
+      {
+        "name": "followsSurfaceLiquidity",
+        "types": "B16@0:8",
+        "imp": 610304,
+        "rel": true
+      },
+      {
+        "name": "cornerRadius",
+        "types": "d16@0:8",
+        "imp": 610320,
+        "rel": true
+      },
+      {
+        "name": "blurRadius",
+        "types": "d16@0:8",
+        "imp": 610336,
+        "rel": true
+      },
+      {
+        "name": "qualityScale",
+        "types": "d16@0:8",
+        "imp": 610352,
+        "rel": true
+      },
+      {
+        "name": "setQualityScale:",
+        "types": "d16@0:8",
+        "imp": 610368,
+        "rel": true
+      },
+      {
+        "name": "capturesAppIcon",
+        "types": "B16@0:8",
+        "imp": 610384,
+        "rel": true
+      },
+      {
+        "name": "setCapturesAppIcon:",
+        "types": "B16@0:8",
+        "imp": 610400,
+        "rel": true
+      },
+      {
+        "name": ".cxx_destruct",
+        "types": "v16@0:8",
+        "imp": 610416,
+        "rel": true
+      }
+    ],
+    "classmethods": [
+      {
+        "name": "layerClass",
+        "types": "#16@0:8",
+        "imp": 607484,
+        "rel": true
+      }
+    ],
+    "ivars": [
+      {
+        "name": "_blurFilter",
+        "type": "@",
+        "offset": 8,
+        "size": 8
+      },
+      {
+        "name": "_fadeLayer",
+        "type": "@\"CALayer\"",
+        "offset": 16,
+        "size": 8
+      },
+      {
+        "name": "_appliedBlurRadius",
+        "type": "d",
+        "offset": 24,
+        "size": 8
+      },
+      {
+        "name": "_backdropConfigured",
+        "type": "B",
+        "offset": 32,
+        "size": 1
+      },
+      {
+        "name": "_followsSurfaceLiquidity",
+        "type": "B",
+        "offset": 33,
+        "size": 1
+      },
+      {
+        "name": "_capturesAppIcon",
+        "type": "B",
+        "offset": 34,
+        "size": 1
+      },
+      {
+        "name": "_cornerRadius",
+        "type": "d",
+        "offset": 40,
+        "size": 8
+      },
+      {
+        "name": "_blurRadius",
+        "type": "d",
+        "offset": 48,
+        "size": 8
+      },
+      {
+        "name": "_qualityScale",
+        "type": "d",
+        "offset": 56,
+        "size": 8
+      }
+    ],
+    "props": [
+      {
+        "name": "followsSurfaceLiquidity",
+        "attrs": "TB,N,V_followsSurfaceLiquidity"
+      },
+      {
+        "name": "cornerRadius",
+        "attrs": "Td,N,V_cornerRadius"
+      },
+      {
+        "name": "blurRadius",
+        "attrs": "Td,N,V_blurRadius"
+      },
+      {
+        "name": "qualityScale",
+        "attrs": "Td,N,V_qualityScale"
+      },
+      {
+        "name": "capturesAppIcon",
+        "attrs": "TB,N,V_capturesAppIcon"
+      }
+    ],
+    "protocols": []
+  },
+  "LGVibranceView": {
+    "name": "LGVibranceView",
+    "superclass": "UIView",
+    "va": 1025536,
+    "istart": 8,
+    "isize": 72,
+    "methods": [
+      {
+        "name": "initWithFrame:",
+        "types": "v16@0:8",
+        "imp": 605124,
+        "rel": true
+      },
+      {
+        "name": "initWithFrame:saturation:contrast:",
+        "types": null,
+        "imp": 605144,
+        "rel": true
+      },
+      {
+        "name": "didMoveToWindow",
+        "types": "v16@0:8",
+        "imp": 605512,
+        "rel": true
+      },
+      {
+        "name": "layoutSubviews",
+        "types": "v16@0:8",
+        "imp": 605588,
+        "rel": true
+      },
+      {
+        "name": "brightness",
+        "types": "d16@0:8",
+        "imp": 605664,
+        "rel": true
+      },
+      {
+        "name": "setCaptureScale:",
+        "types": "d16@0:8",
+        "imp": 605680,
+        "rel": true
+      },
+      {
+        "name": "setBrightness:",
+        "types": "d16@0:8",
+        "imp": 605824,
+        "rel": true
+      },
+      {
+        "name": "applyFilters",
+        "types": "v16@0:8",
+        "imp": 605936,
+        "rel": true
+      },
+      {
+        "name": "updateShapeForBounds:",
+        "types": "v16@0:8",
+        "imp": 606760,
+        "rel": true
+      },
+      {
+        "name": "updateShapeWithScale:stretchX:stretchY:shiftX:shiftY:",
+        "types": "B16@0:8",
+        "imp": 606852,
+        "rel": true
+      },
+      {
+        "name": "captureScale",
+        "types": "d16@0:8",
+        "imp": 607172,
+        "rel": true
+      },
+      {
+        "name": ".cxx_destruct",
+        "types": "v16@0:8",
+        "imp": 607188,
+        "rel": true
+      }
+    ],
+    "classmethods": [
+      {
+        "name": "layerClass",
+        "types": "#16@0:8",
+        "imp": 605060,
+        "rel": true
+      }
+    ],
+    "ivars": [
+      {
+        "name": "_baseSize",
+        "type": "{CGSize=\"width\"d\"height\"d}",
+        "offset": 8,
+        "size": 16
+      },
+      {
+        "name": "_saturation",
+        "type": "d",
+        "offset": 24,
+        "size": 8
+      },
+      {
+        "name": "_contrast",
+        "type": "d",
+        "offset": 32,
+        "size": 8
+      },
+      {
+        "name": "_brightness",
+        "type": "d",
+        "offset": 40,
+        "size": 8
+      },
+      {
+        "name": "_filters",
+        "type": "@\"NSArray\"",
+        "offset": 48,
+        "size": 8
+      },
+      {
+        "name": "_backdropConfigured",
+        "type": "B",
+        "offset": 56,
+        "size": 1
+      },
+      {
+        "name": "_captureScale",
+        "type": "d",
+        "offset": 64,
+        "size": 8
+      }
+    ],
+    "props": [
+      {
+        "name": "brightness",
+        "attrs": "Td,N"
+      },
+      {
+        "name": "captureScale",
+        "attrs": "Td,N,V_captureScale"
+      }
+    ],
+    "protocols": []
+  },
+  "LGVibranceGlowView": {
+    "name": "LGVibranceGlowView",
+    "superclass": "UIView",
+    "va": 1026176,
+    "istart": 8,
+    "isize": 80,
+    "methods": [
+      {
+        "name": "glowPoint",
+        "types": "{CGPoint=dd}16@0:8",
+        "imp": 619424,
+        "rel": true
+      },
+      {
+        "name": "brightness",
+        "types": "d16@0:8",
+        "imp": 619444,
+        "rel": true
+      },
+      {
+        "name": "setBrightness:",
+        "types": "d16@0:8",
+        "imp": 619460,
+        "rel": true
+      },
+      {
+        "name": "initWithFrame:",
+        "types": "v16@0:8",
+        "imp": 619476,
+        "rel": true
+      },
+      {
+        "name": "layoutSubviews",
+        "types": "v16@0:8",
+        "imp": 620172,
+        "rel": true
+      },
+      {
+        "name": "didMoveToSuperview",
+        "types": "v16@0:8",
+        "imp": 620288,
+        "rel": true
+      },
+      {
+        "name": "didMoveToWindow",
+        "types": "v16@0:8",
+        "imp": 620392,
+        "rel": true
+      },
+      {
+        "name": "hostIsVisible",
+        "types": "B16@0:8",
+        "imp": 620496,
+        "rel": true
+      },
+      {
+        "name": "checkHostVisibility:",
+        "types": "@16@0:8",
+        "imp": 620780,
+        "rel": true
+      },
+      {
+        "name": "startVisibilityCheck",
+        "types": "v16@0:8",
+        "imp": 620852,
+        "rel": true
+      },
+      {
+        "name": "stopVisibilityCheck",
+        "types": "v16@0:8",
+        "imp": 621052,
+        "rel": true
+      },
+      {
+        "name": "moveToPoint:",
+        "types": "B16@0:8",
+        "imp": 621124,
+        "rel": true
+      },
+      {
+        "name": "showAtPoint:",
+        "types": "B16@0:8",
+        "imp": 621368,
+        "rel": true
+      },
+      {
+        "name": "hideGlow",
+        "types": "v16@0:8",
+        "imp": 622136,
+        "rel": true
+      },
+      {
+        "name": "stopGlow",
+        "types": "v16@0:8",
+        "imp": 624464,
+        "rel": true
+      },
+      {
+        "name": "animateMaskOpacity:duration:",
+        "types": "q16@0:8",
+        "imp": 624688,
+        "rel": true
+      },
+      {
+        "name": "diameter",
+        "types": "d16@0:8",
+        "imp": 625076,
+        "rel": true
+      },
+      {
+        "name": "setDiameter:",
+        "types": "d16@0:8",
+        "imp": 625092,
+        "rel": true
+      },
+      {
+        "name": "spreadsOnRelease",
+        "types": "B16@0:8",
+        "imp": 625108,
+        "rel": true
+      },
+      {
+        "name": "setSpreadsOnRelease:",
+        "types": "B16@0:8",
+        "imp": 625124,
+        "rel": true
+      },
+      {
+        "name": ".cxx_destruct",
+        "types": "v16@0:8",
+        "imp": 625140,
+        "rel": true
+      }
+    ],
+    "classmethods": [],
+    "ivars": [
+      {
+        "name": "_vibrance",
+        "type": "@\"LGVibranceView\"",
+        "offset": 8,
+        "size": 8
+      },
+      {
+        "name": "_glowMask",
+        "type": "@\"CAGradientLayer\"",
+        "offset": 16,
+        "size": 8
+      },
+      {
+        "name": "_glowPoint",
+        "type": "{CGPoint=\"x\"d\"y\"d}",
+        "offset": 24,
+        "size": 16
+      },
+      {
+        "name": "_visibilityDisplayLink",
+        "type": "@\"CADisplayLink\"",
+        "offset": 40,
+        "size": 8
+      },
+      {
+        "name": "_releaseActive",
+        "type": "B",
+        "offset": 48,
+        "size": 1
+      },
+      {
+        "name": "_releaseGeneration",
+        "type": "Q",
+        "offset": 56,
+        "size": 8
+      },
+      {
+        "name": "_spreadsOnRelease",
+        "type": "B",
+        "offset": 64,
+        "size": 1
+      },
+      {
+        "name": "_diameter",
+        "type": "d",
+        "offset": 72,
+        "size": 8
+      }
+    ],
+    "props": [
+      {
+        "name": "diameter",
+        "attrs": "Td,N,V_diameter"
+      },
+      {
+        "name": "brightness",
+        "attrs": "Td,N"
+      },
+      {
+        "name": "spreadsOnRelease",
+        "attrs": "TB,N,V_spreadsOnRelease"
+      },
+      {
+        "name": "glowPoint",
+        "attrs": "T{CGPoint=dd},R,N"
+      }
+    ],
+    "protocols": []
+  },
+  "LGButtonView": {
+    "name": "LGButtonView",
+    "superclass": "UIControl",
+    "va": 1026336,
+    "istart": 8,
+    "isize": 136,
+    "methods": [
+      {
+        "name": "commonInitWithBlurRadius:",
+        "types": "d16@0:8",
+        "imp": 627132,
+        "rel": true
+      },
+      {
+        "name": "initWithFrame:symbolName:blurRadius:",
+        "types": "{CGPoint=dd}16@0:8",
+        "imp": 630280,
+        "rel": true
+      },
+      {
+        "name": "initWithFrame:title:blurRadius:",
+        "types": "{CGPoint=dd}16@0:8",
+        "imp": 630852,
+        "rel": true
+      },
+      {
+        "name": "updateLayoutWithFrame:",
+        "types": "v16@0:8",
+        "imp": 631424,
+        "rel": true
+      },
+      {
+        "name": "intrinsicContentSize",
+        "types": "{CGSize=dd}16@0:8",
+        "imp": 631944,
+        "rel": true
+      },
+      {
+        "name": "refreshGlass",
+        "types": "v16@0:8",
+        "imp": 632020,
+        "rel": true
+      },
+      {
+        "name": "didMoveToSuperview",
+        "types": "v16@0:8",
+        "imp": 632088,
+        "rel": true
+      },
+      {
+        "name": "didMoveToWindow",
+        "types": "v16@0:8",
+        "imp": 632164,
+        "rel": true
+      },
+      {
+        "name": "layoutSubviews",
+        "types": "v16@0:8",
+        "imp": 632240,
+        "rel": true
+      },
+      {
+        "name": "unclipHierarchy",
+        "types": "v16@0:8",
+        "imp": 633720,
+        "rel": true
+      },
+      {
+        "name": "updateShapeWithTransform:shiftX:shiftY:",
+        "types": "{CGPoint=dd}16@0:8",
+        "imp": 633944,
+        "rel": true
+      },
+      {
+        "name": "updateGlowPositionWithTouchPoint:shiftX:shiftY:",
+        "types": "{CGPoint=dd}16@0:8",
+        "imp": 634332,
+        "rel": true
+      },
+      {
+        "name": "setPrimaryMenu:",
+        "types": "@16@0:8",
+        "imp": 634588,
+        "rel": true
+      },
+      {
+        "name": "lg_menuButtonTouchDown",
+        "types": "v16@0:8",
+        "imp": 635340,
+        "rel": true
+      },
+      {
+        "name": "lg_menuButtonTouchUp",
+        "types": "v16@0:8",
+        "imp": 635636,
+        "rel": true
+      },
+      {
+        "name": "lg_menuButtonTouchMoved:forEvent:",
+        "types": "@\"UIView\"16@0:8",
+        "imp": 635640,
+        "rel": true
+      },
+      {
+        "name": "presentMenu",
+        "types": "v16@0:8",
+        "imp": 635768,
+        "rel": true
+      },
+      {
+        "name": "beginTrackingWithTouch:withEvent:",
+        "types": "@\"NSString\"16@0:8",
+        "imp": 635880,
+        "rel": true
+      },
+      {
+        "name": "continueTrackingWithTouch:withEvent:",
+        "types": "@\"NSString\"16@0:8",
+        "imp": 635936,
+        "rel": true
+      },
+      {
+        "name": "endTrackingWithTouch:withEvent:",
+        "types": "@\"UIView\"16@0:8",
+        "imp": 635992,
+        "rel": true
+      },
+      {
+        "name": "cancelTrackingWithEvent:",
+        "types": "@16@0:8",
+        "imp": 636472,
+        "rel": true
+      },
+      {
+        "name": "pointInside:withEvent:",
+        "types": null,
+        "imp": 636476,
+        "rel": true
+      },
+      {
+        "name": "handleTouchDownAtPoint:",
+        "types": "B16@0:8",
+        "imp": 636652,
+        "rel": true
+      },
+      {
+        "name": "handleTouchMovedToPoint:",
+        "types": "B16@0:8",
+        "imp": 637600,
+        "rel": true
+      },
+      {
+        "name": "handleTouchEnded",
+        "types": "v16@0:8",
+        "imp": 638372,
+        "rel": true
+      },
+      {
+        "name": "handleTouchCancelled",
+        "types": "v16@0:8",
+        "imp": 639656,
+        "rel": true
+      },
+      {
+        "name": "backgroundContainer",
+        "types": "@16@0:8",
+        "imp": 639660,
+        "rel": true
+      },
+      {
+        "name": "setBackgroundContainer:",
+        "types": "@16@0:8",
+        "imp": 639676,
+        "rel": true
+      },
+      {
+        "name": "shadowPlate",
+        "types": "@16@0:8",
+        "imp": 639696,
+        "rel": true
+      },
+      {
+        "name": "setShadowPlate:",
+        "types": "@16@0:8",
+        "imp": 639712,
+        "rel": true
+      },
+      {
+        "name": "lgView",
+        "types": "@16@0:8",
+        "imp": 639732,
+        "rel": true
+      },
+      {
+        "name": "setLgView:",
+        "types": "@16@0:8",
+        "imp": 639748,
+        "rel": true
+      },
+      {
+        "name": "darkTintView",
+        "types": "@16@0:8",
+        "imp": 639768,
+        "rel": true
+      },
+      {
+        "name": "setDarkTintView:",
+        "types": "@16@0:8",
+        "imp": 639784,
+        "rel": true
+      },
+      {
+        "name": "innerGlowView",
+        "types": "@16@0:8",
+        "imp": 639804,
+        "rel": true
+      },
+      {
+        "name": "setInnerGlowView:",
+        "types": "@16@0:8",
+        "imp": 639820,
+        "rel": true
+      },
+      {
+        "name": "glyphImageView",
+        "types": "@16@0:8",
+        "imp": 639840,
+        "rel": true
+      },
+      {
+        "name": "setGlyphImageView:",
+        "types": "@16@0:8",
+        "imp": 639856,
+        "rel": true
+      },
+      {
+        "name": "titleLabel",
+        "types": "@16@0:8",
+        "imp": 639876,
+        "rel": true
+      },
+      {
+        "name": "setTitleLabel:",
+        "types": "@16@0:8",
+        "imp": 639892,
+        "rel": true
+      },
+      {
+        "name": "isPressed",
+        "types": "B16@0:8",
+        "imp": 639912,
+        "rel": true
+      },
+      {
+        "name": "setIsPressed:",
+        "types": "B16@0:8",
+        "imp": 639928,
+        "rel": true
+      },
+      {
+        "name": "touchStartPoint",
+        "types": "{CGPoint=dd}16@0:8",
+        "imp": 639944,
+        "rel": true
+      },
+      {
+        "name": "setTouchStartPoint:",
+        "types": "B16@0:8",
+        "imp": 639964,
+        "rel": true
+      },
+      {
+        "name": "actionHandler",
+        "types": "@?16@0:8",
+        "imp": 639984,
+        "rel": true
+      },
+      {
+        "name": "setActionHandler:",
+        "types": "@?16@0:8",
+        "imp": 640000,
+        "rel": true
+      },
+      {
+        "name": "navigationController",
+        "types": "@16@0:8",
+        "imp": 640012,
+        "rel": true
+      },
+      {
+        "name": "setNavigationController:",
+        "types": "v24@0:8@16",
+        "imp": 640064,
+        "rel": true
+      },
+      {
+        "name": "primaryMenu",
+        "types": "@16@0:8",
+        "imp": 640084,
+        "rel": true
+      },
+      {
+        "name": "menuAnchorButton",
+        "types": "@16@0:8",
+        "imp": 640100,
+        "rel": true
+      },
+      {
+        "name": "setMenuAnchorButton:",
+        "types": "@16@0:8",
+        "imp": 640116,
+        "rel": true
+      },
+      {
+        "name": "touchDownTime",
+        "types": "d16@0:8",
+        "imp": 640136,
+        "rel": true
+      },
+      {
+        "name": "setTouchDownTime:",
+        "types": "d16@0:8",
+        "imp": 640152,
+        "rel": true
+      },
+      {
+        "name": "touchCycleId",
+        "types": "Q16@0:8",
+        "imp": 640168,
+        "rel": true
+      },
+      {
+        "name": "setTouchCycleId:",
+        "types": "Q16@0:8",
+        "imp": 640184,
+        "rel": true
+      },
+      {
+        "name": "stretchActive",
+        "types": "B16@0:8",
+        "imp": 640200,
+        "rel": true
+      },
+      {
+        "name": "setStretchActive:",
+        "types": "B16@0:8",
+        "imp": 640216,
+        "rel": true
+      },
+      {
+        "name": ".cxx_destruct",
+        "types": "v16@0:8",
+        "imp": 640232,
+        "rel": true
+      }
+    ],
+    "classmethods": [],
+    "ivars": [
+      {
+        "name": "_isPressed",
+        "type": "B",
+        "offset": 8,
+        "size": 1
+      },
+      {
+        "name": "_stretchActive",
+        "type": "B",
+        "offset": 9,
+        "size": 1
+      },
+      {
+        "name": "_backgroundContainer",
+        "type": "@\"UIView\"",
+        "offset": 16,
+        "size": 8
+      },
+      {
+        "name": "_shadowPlate",
+        "type": "@\"UIView\"",
+        "offset": 24,
+        "size": 8
+      },
+      {
+        "name": "_lgView",
+        "type": "@\"LGLiveBackdropView\"",
+        "offset": 32,
+        "size": 8
+      },
+      {
+        "name": "_darkTintView",
+        "type": "@\"UIView\"",
+        "offset": 40,
+        "size": 8
+      },
+      {
+        "name": "_innerGlowView",
+        "type": "@\"LGVibranceGlowView\"",
+        "offset": 48,
+        "size": 8
+      },
+      {
+        "name": "_glyphImageView",
+        "type": "@\"UIImageView\"",
+        "offset": 56,
+        "size": 8
+      },
+      {
+        "name": "_titleLabel",
+        "type": "@\"UILabel\"",
+        "offset": 64,
+        "size": 8
+      },
+      {
+        "name": "_actionHandler",
+        "type": "@?",
+        "offset": 72,
+        "size": 8
+      },
+      {
+        "name": "_navigationController",
+        "type": "@\"UINavigationController\"",
+        "offset": 80,
+        "size": 8
+      },
+      {
+        "name": "_primaryMenu",
+        "type": "@\"UIMenu\"",
+        "offset": 88,
+        "size": 8
+      },
+      {
+        "name": "_menuAnchorButton",
+        "type": "@\"UIButton\"",
+        "offset": 96,
+        "size": 8
+      },
+      {
+        "name": "_touchDownTime",
+        "type": "d",
+        "offset": 104,
+        "size": 8
+      },
+      {
+        "name": "_touchCycleId",
+        "type": "Q",
+        "offset": 112,
+        "size": 8
+      },
+      {
+        "name": "_touchStartPoint",
+        "type": "{CGPoint=\"x\"d\"y\"d}",
+        "offset": 120,
+        "size": 16
+      }
+    ],
+    "props": [
+      {
+        "name": "touchDownTime",
+        "attrs": "Td,N,V_touchDownTime"
+      },
+      {
+        "name": "touchCycleId",
+        "attrs": "TQ,N,V_touchCycleId"
+      },
+      {
+        "name": "stretchActive",
+        "attrs": "TB,N,V_stretchActive"
+      },
+      {
+        "name": "backgroundContainer",
+        "attrs": "T@\"UIView\",&,N,V_backgroundContainer"
+      },
+      {
+        "name": "shadowPlate",
+        "attrs": "T@\"UIView\",&,N,V_shadowPlate"
+      },
+      {
+        "name": "lgView",
+        "attrs": "T@\"LGLiveBackdropView\",&,N,V_lgView"
+      },
+      {
+        "name": "darkTintView",
+        "attrs": "T@\"UIView\",&,N,V_darkTintView"
+      },
+      {
+        "name": "innerGlowView",
+        "attrs": "T@\"LGVibranceGlowView\",&,N,V_innerGlowView"
+      },
+      {
+        "name": "glyphImageView",
+        "attrs": "T@\"UIImageView\",&,N,V_glyphImageView"
+      },
+      {
+        "name": "titleLabel",
+        "attrs": "T@\"UILabel\",&,N,V_titleLabel"
+      },
+      {
+        "name": "isPressed",
+        "attrs": "TB,N,V_isPressed"
+      },
+      {
+        "name": "touchStartPoint",
+        "attrs": "T{CGPoint=dd},N,V_touchStartPoint"
+      },
+      {
+        "name": "actionHandler",
+        "attrs": "T@?,C,N,V_actionHandler"
+      },
+      {
+        "name": "navigationController",
+        "attrs": "T@\"UINavigationController\",W,N,V_navigationController"
+      },
+      {
+        "name": "primaryMenu",
+        "attrs": "T@\"UIMenu\",&,N,V_primaryMenu"
+      },
+      {
+        "name": "menuAnchorButton",
+        "attrs": "T@\"UIButton\",&,N,V_menuAnchorButton"
+      }
+    ],
+    "protocols": []
+  },
+  "LGLiveBackdropView": {
+    "name": "LGLiveBackdropView",
+    "superclass": "UIView",
+    "va": 1026736,
+    "istart": 8,
+    "isize": 440,
+    "methods": [
+      {
+        "name": "lg_wantsShaderRim",
+        "types": "B16@0:8",
+        "imp": 658648,
+        "rel": true
+      },
+      {
+        "name": "lgEffectiveFilterType",
+        "types": "@16@0:8",
+        "imp": 659052,
+        "rel": true
+      },
+      {
+        "name": "lgBackdropLayer",
+        "types": "@16@0:8",
+        "imp": 660012,
+        "rel": true
+      },
+      {
+        "name": "initWithFrame:",
+        "types": "v16@0:8",
+        "imp": 660028,
+        "rel": true
+      },
+      {
+        "name": "initWithFrame:groupName:",
+        "types": "q16@0:8",
+        "imp": 660040,
+        "rel": true
+      },
+      {
+        "name": "initWithFrame:groupName:filterType:",
+        "types": "q16@0:8",
+        "imp": 660048,
+        "rel": true
+      },
+      {
+        "name": "dealloc",
+        "types": "v16@0:8",
+        "imp": 661272,
+        "rel": true
+      },
+      {
+        "name": "didMoveToWindow",
+        "types": "v16@0:8",
+        "imp": 661372,
+        "rel": true
+      },
+      {
+        "name": "traitCollectionDidChange:",
+        "types": "@16@0:8",
+        "imp": 661448,
+        "rel": true
+      },
+      {
+        "name": "lgSpecularEnabledOverride",
+        "types": "@16@0:8",
+        "imp": 661636,
+        "rel": true
+      },
+      {
+        "name": "setLgSpecularEnabledOverride:",
+        "types": "@16@0:8",
+        "imp": 661648,
+        "rel": true
+      },
+      {
+        "name": "setLgSpecularOpacityOverride:",
+        "types": "@16@0:8",
+        "imp": 661836,
+        "rel": true
+      },
+      {
+        "name": "lgSpecularOpacityOverride",
+        "types": "@16@0:8",
+        "imp": 662008,
+        "rel": true
+      },
+      {
+        "name": "setLgNativeBlurRadiusOverride:",
+        "types": "@16@0:8",
+        "imp": 662012,
+        "rel": true
+      },
+      {
+        "name": "lgNativeBlurRadiusOverride",
+        "types": "@16@0:8",
+        "imp": 662168,
+        "rel": true
+      },
+      {
+        "name": "layoutSubviews",
+        "types": "v16@0:8",
+        "imp": 662172,
+        "rel": true
+      },
+      {
+        "name": "updateNativeBlurOverlayWithRadius:",
+        "types": "d16@0:8",
+        "imp": 662520,
+        "rel": true
+      },
+      {
+        "name": "setLgShapeRect:",
+        "types": "v16@0:8",
+        "imp": 663548,
+        "rel": true
+      },
+      {
+        "name": "setLgShapeCornerRadius:",
+        "types": "d16@0:8",
+        "imp": 663860,
+        "rel": true
+      },
+      {
+        "name": "invalidateSpecularCache",
+        "types": "v16@0:8",
+        "imp": 664100,
+        "rel": true
+      },
+      {
+        "name": "lg_setRimRasterization:",
+        "types": "B16@0:8",
+        "imp": 664132,
+        "rel": true
+      },
+      {
+        "name": "lg_enableRimRasterization",
+        "types": "v16@0:8",
+        "imp": 665124,
+        "rel": true
+      },
+      {
+        "name": "newSpecularCenterGlowLayer",
+        "types": "@16@0:8",
+        "imp": 665132,
+        "rel": true
+      },
+      {
+        "name": "updateSpecular",
+        "types": "v16@0:8",
+        "imp": 665604,
+        "rel": true
+      },
+      {
+        "name": "applySpecularAngle:",
+        "types": "d16@0:8",
+        "imp": 674644,
+        "rel": true
+      },
+      {
+        "name": "applyFilters",
+        "types": "v16@0:8",
+        "imp": 674976,
+        "rel": true
+      },
+      {
+        "name": "reapplyFilterForParameterReload",
+        "types": "v16@0:8",
+        "imp": 677940,
+        "rel": true
+      },
+      {
+        "name": "lgInvalidateFilterContents",
+        "types": "v16@0:8",
+        "imp": 678160,
+        "rel": true
+      },
+      {
+        "name": "lgFilterAttached",
+        "types": "B16@0:8",
+        "imp": 678288,
+        "rel": true
+      },
+      {
+        "name": "lgFilterType",
+        "types": "@16@0:8",
+        "imp": 678304,
+        "rel": true
+      },
+      {
+        "name": "setLgFilterType:",
+        "types": "@16@0:8",
+        "imp": 678320,
+        "rel": true
+      },
+      {
+        "name": "lgShapeRect",
+        "types": "{CGRect={CGPoint=dd}{CGSize=dd}}16@0:8",
+        "imp": 678332,
+        "rel": true
+      },
+      {
+        "name": "lgShapeCornerRadius",
+        "types": "d16@0:8",
+        "imp": 678356,
+        "rel": true
+      },
+      {
+        "name": "lgBackdropZoom",
+        "types": "d16@0:8",
+        "imp": 678372,
+        "rel": true
+      },
+      {
+        "name": "setLgBackdropZoom:",
+        "types": "v24@0:8d16",
+        "imp": 678388,
+        "rel": true
+      },
+      {
+        "name": ".cxx_destruct",
+        "types": "v16@0:8",
+        "imp": 678404,
+        "rel": true
+      }
+    ],
+    "classmethods": [
+      {
+        "name": "layerClass",
+        "types": "#16@0:8",
+        "imp": 660000,
+        "rel": true
+      }
+    ],
+    "ivars": [
+      {
+        "name": "_lgGroupName",
+        "type": "@\"NSString\"",
+        "offset": 8,
+        "size": 8
+      },
+      {
+        "name": "_lgUniqueGroupName",
+        "type": "@\"NSString\"",
+        "offset": 16,
+        "size": 8
+      },
+      {
+        "name": "_darkEdgeLayer",
+        "type": "@\"CAGradientLayer\"",
+        "offset": 24,
+        "size": 8
+      },
+      {
+        "name": "_darkEdgeMask",
+        "type": "@\"CAShapeLayer\"",
+        "offset": 32,
+        "size": 8
+      },
+      {
+        "name": "_fresnelGlareLayer",
+        "type": "@\"CAGradientLayer\"",
+        "offset": 40,
+        "size": 8
+      },
+      {
+        "name": "_fresnelGlareMask",
+        "type": "@\"CAGradientLayer\"",
+        "offset": 48,
+        "size": 8
+      },
+      {
+        "name": "_specularLayer",
+        "type": "@\"CAGradientLayer\"",
+        "offset": 56,
+        "size": 8
+      },
+      {
+        "name": "_specularMask",
+        "type": "@\"CAShapeLayer\"",
+        "offset": 64,
+        "size": 8
+      },
+      {
+        "name": "_specularCenterGlow",
+        "type": "@\"CAGradientLayer\"",
+        "offset": 72,
+        "size": 8
+      },
+      {
+        "name": "_specularVibrance",
+        "type": "@\"LGVibranceView\"",
+        "offset": 80,
+        "size": 8
+      },
+      {
+        "name": "_vibrantSpecularMask",
+        "type": "@\"CALayer\"",
+        "offset": 88,
+        "size": 8
+      },
+      {
+        "name": "_inwardGlowMask",
+        "type": "@\"CALayer\"",
+        "offset": 96,
+        "size": 8
+      },
+      {
+        "name": "_edge",
+        "type": "@\"CAShapeLayer\"",
+        "offset": 104,
+        "size": 8
+      },
+      {
+        "name": "_refractionLayer",
+        "type": "@\"CALayer\"",
+        "offset": 112,
+        "size": 8
+      },
+      {
+        "name": "_nativeBlurView",
+        "type": "@\"UIView\"",
+        "offset": 120,
+        "size": 8
+      },
+      {
+        "name": "_nativeBlurRadius",
+        "type": "d",
+        "offset": 128,
+        "size": 8
+      },
+      {
+        "name": "_backdropConfigured",
+        "type": "B",
+        "offset": 136,
+        "size": 1
+      },
+      {
+        "name": "_filterAttached",
+        "type": "B",
+        "offset": 137,
+        "size": 1
+      },
+      {
+        "name": "_lgId",
+        "type": "I",
+        "offset": 140,
+        "size": 4
+      },
+      {
+        "name": "_appliedScale",
+        "type": "d",
+        "offset": 144,
+        "size": 8
+      },
+      {
+        "name": "_appliedBackdropZoom",
+        "type": "d",
+        "offset": 152,
+        "size": 8
+      },
+      {
+        "name": "_parameterRefreshVariant",
+        "type": "B",
+        "offset": 160,
+        "size": 1
+      },
+      {
+        "name": "_lastRadiusStep",
+        "type": "q",
+        "offset": 168,
+        "size": 8
+      },
+      {
+        "name": "_appliedSpecularOpacity",
+        "type": "d",
+        "offset": 176,
+        "size": 8
+      },
+      {
+        "name": "_appliedLayoutBounds",
+        "type": "{CGRect=\"origin\"{CGPoint=\"x\"d\"y\"d}\"size\"{CGSize=\"width\"d\"height\"d}}",
+        "offset": 184,
+        "size": 32
+      },
+      {
+        "name": "_appliedLayoutShape",
+        "type": "{CGRect=\"origin\"{CGPoint=\"x\"d\"y\"d}\"size\"{CGSize=\"width\"d\"height\"d}}",
+        "offset": 216,
+        "size": 32
+      },
+      {
+        "name": "_appliedLayoutRadius",
+        "type": "d",
+        "offset": 248,
+        "size": 8
+      },
+      {
+        "name": "_hasAppliedLayout",
+        "type": "B",
+        "offset": 256,
+        "size": 1
+      },
+      {
+        "name": "_specularModelIOS27",
+        "type": "B",
+        "offset": 257,
+        "size": 1
+      },
+      {
+        "name": "_shaderRim",
+        "type": "B",
+        "offset": 258,
+        "size": 1
+      },
+      {
+        "name": "_specularInputsValid",
+        "type": "B",
+        "offset": 259,
+        "size": 1
+      },
+      {
+        "name": "_specularInputBounds",
+        "type": "{CGRect=\"origin\"{CGPoint=\"x\"d\"y\"d}\"size\"{CGSize=\"width\"d\"height\"d}}",
+        "offset": 264,
+        "size": 32
+      },
+      {
+        "name": "_specularInputShape",
+        "type": "{CGRect=\"origin\"{CGPoint=\"x\"d\"y\"d}\"size\"{CGSize=\"width\"d\"height\"d}}",
+        "offset": 296,
+        "size": 32
+      },
+      {
+        "name": "_specularInputRadius",
+        "type": "d",
+        "offset": 328,
+        "size": 8
+      },
+      {
+        "name": "_specularInputAlpha",
+        "type": "d",
+        "offset": 336,
+        "size": 8
+      },
+      {
+        "name": "_specularInputScale",
+        "type": "d",
+        "offset": 344,
+        "size": 8
+      },
+      {
+        "name": "_specularInputMode",
+        "type": "q",
+        "offset": 352,
+        "size": 8
+      },
+      {
+        "name": "_specularInputCurve",
+        "type": "@\"NSString\"",
+        "offset": 360,
+        "size": 8
+      },
+      {
+        "name": "_captureLogTime",
+        "type": "d",
+        "offset": 368,
+        "size": 8
+      },
+      {
+        "name": "_captureLogCount",
+        "type": "I",
+        "offset": 376,
+        "size": 4
+      },
+      {
+        "name": "_lgFilterType",
+        "type": "@\"NSString\"",
+        "offset": 384,
+        "size": 8
+      },
+      {
+        "name": "_lgShapeCornerRadius",
+        "type": "d",
+        "offset": 392,
+        "size": 8
+      },
+      {
+        "name": "_lgBackdropZoom",
+        "type": "d",
+        "offset": 400,
+        "size": 8
+      },
+      {
+        "name": "_lgShapeRect",
+        "type": "{CGRect=\"origin\"{CGPoint=\"x\"d\"y\"d}\"size\"{CGSize=\"width\"d\"height\"d}}",
+        "offset": 408,
+        "size": 32
+      }
+    ],
+    "props": [
+      {
+        "name": "lgFilterType",
+        "attrs": "T@\"NSString\",C,N,V_lgFilterType"
+      },
+      {
+        "name": "lgBackdropLayer",
+        "attrs": "T@\"CALayer\",R,N"
+      },
+      {
+        "name": "lgSpecularEnabledOverride",
+        "attrs": "T@\"NSNumber\",C,N"
+      },
+      {
+        "name": "lgSpecularOpacityOverride",
+        "attrs": "T@\"NSNumber\",C,N"
+      },
+      {
+        "name": "lgNativeBlurRadiusOverride",
+        "attrs": "T@\"NSNumber\",C,N"
+      },
+      {
+        "name": "lgShapeRect",
+        "attrs": "T{CGRect={CGPoint=dd}{CGSize=dd}},N,V_lgShapeRect"
+      },
+      {
+        "name": "lgShapeCornerRadius",
+        "attrs": "Td,N,V_lgShapeCornerRadius"
+      },
+      {
+        "name": "lgBackdropZoom",
+        "attrs": "Td,N,V_lgBackdropZoom"
+      }
+    ],
+    "protocols": []
+  }
+}

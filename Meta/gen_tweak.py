@@ -65,6 +65,7 @@ PRELUDE = '''// Tweak.xm — clock subsystem entry points
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
 #import <objc/runtime.h>
+#import <substrate.h>
 #import "LGClockGlassView.h"
 #import "LGClockLayoutDriver.h"
 #import "LGClockSupport.h"
@@ -72,6 +73,12 @@ PRELUDE = '''// Tweak.xm — clock subsystem entry points
 #import "LGClockSavedDockCoordinator.h"
 
 static LGClockLayoutDriver *gDriver;
+
+static void LGClockPreferencesChanged(CFNotificationCenterRef center, void *observer,
+                                     CFStringRef name, const void *object,
+                                     CFDictionaryRef userInfo) {
+    LGReloadPreferences();
+}
 
 static void LGClockAttachToDateView(UIView *dateView) {
     if (!dateView) return;
@@ -86,6 +93,9 @@ static void LGClockAttachToDateView(UIView *dateView) {
     LGClockGlassView *glass = [[LGClockGlassView alloc] initWithFrame:frame];
     glass.autoresizingMask = UIViewAutoresizingFlexibleWidth | UIViewAutoresizingFlexibleHeight;
     [glass refreshAppearance];
+    // Do not attach an unmasked blur rectangle or replace stock time until
+    // the actual clock filter, field acknowledgement and glyph path exist.
+    if (!glass.clockRendererReady) return;
     [dateView addSubview:glass];
     objc_setAssociatedObject(dateView, kGlassKey, glass, OBJC_ASSOCIATION_RETAIN_NONATOMIC);
 
@@ -219,8 +229,8 @@ def build():
             out.append('static IMP g_%s;' % tag)
             out.append(runtime_signature(sel, tag) + ' {')
             if sel == 'dealloc':
-                # object is freed by %orig; fire first, then call orig.
-                out.append('    LGClockHookDidFire(@"%s", @"%s", self);' % (cls, sel))
+                # Never load the receiver view or retain self during deallocation.
+                # Repaint forwarding has no safe dealloc-side action to perform.
                 out.append('    %s;' % orig_call(sel, tag, ret))
             else:
                 out.append('    %s;' % orig_call(sel, tag, ret))
@@ -250,10 +260,9 @@ def build():
             out.append('        Class c = %s;' % lookup)
             out.append('        if (c) {')
             out.append('            Method m = class_getInstanceMethod(c, %s);' % selstr)
-            out.append('            if (m) {')
-            out.append('                g_%s = method_getImplementation(m);' % tag)
+            out.append('            if (m && !g_%s) {' % tag)
             out.append('                // __hook__ %s %s' % (cls, sel))
-            out.append('                method_setImplementation(m, (IMP)lg_runtime_%s);' % tag)
+            out.append('                MSHookMessageEx(c, %s, (IMP)lg_runtime_%s, &g_%s);' % (selstr, tag, tag))
             out.append('            }')
             out.append('        }')
             out.append('    }')
@@ -262,7 +271,7 @@ def build():
         out.append('\n%ctor {')
         out.append('    LGReloadPreferences();')
         out.append('    CFNotificationCenterAddObserver(CFNotificationCenterGetDarwinNotifyCenter(), NULL,')
-        out.append('        (CFNotificationCallback)LGReloadPreferences,')
+        out.append('        LGClockPreferencesChanged,')
         out.append('        (__bridge CFStringRef)kLGClockPrefsChangedNotification, NULL,')
         out.append('        CFNotificationSuspensionBehaviorDeliverImmediately);')
         out.append('    LGClockInstallRuntimeHooks();')
@@ -272,7 +281,7 @@ def build():
 %ctor {
     LGReloadPreferences();
     CFNotificationCenterAddObserver(CFNotificationCenterGetDarwinNotifyCenter(), NULL,
-        (CFNotificationCallback)LGReloadPreferences,
+        LGClockPreferencesChanged,
         (__bridge CFStringRef)kLGClockPrefsChangedNotification, NULL,
         CFNotificationSuspensionBehaviorDeliverImmediately);
 }

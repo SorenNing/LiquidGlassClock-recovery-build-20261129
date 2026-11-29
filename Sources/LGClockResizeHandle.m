@@ -55,9 +55,7 @@
     [vibrance setBrightness:kLGClockVibranceBrightness];
     [self.backgroundContainer addSubview:vibrance];
 
-    LGVibranceView *innerGlow = [[LGVibranceView alloc] initWithFrame:self.bounds
-                                                           saturation:0.0
-                                                             contrast:0.0];
+    LGVibranceGlowView *innerGlow = [[LGVibranceGlowView alloc] initWithFrame:self.bounds];
     [innerGlow setBrightness:kLGClockSpecularBrightness];
     [innerGlow setDiameter:150.0];
     self.innerGlowView = innerGlow;

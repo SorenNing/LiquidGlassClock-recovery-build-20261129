@@ -1,0 +1,10 @@
+{
+  "sha256": "05d55e844f54ee2381070547325607d13f2b981ffe306e64aa8b1eabde6dbf17",
+  "classes": [
+    "LGBlurView",
+    "LGVibranceView",
+    "LGVibranceGlowView",
+    "LGButtonView",
+    "LGLiveBackdropView"
+  ]
+}

@@ -1,6 +1,14 @@
 # Build status — 2026-11-29
 
-## Latest native build
+## Current source recovery (supersedes the prior failed build below)
+
+Four independent base source units have now been added. Blur and vibrance reconstruct the observed native CAFilter chains; button/glow implement the clock-facing subset with explicitly documented animation differences. Backdrop implements actual layer creation, native blur, custom-filter lookup/attachment/readback and invalidation. No original dylib is bundled or linked and unresolved-symbol linker suppression is not used.
+
+The original custom clock shader registration, complete shared-field consumer and original rim renderer remain unrecovered. A valid native link/package is only an experimental integration artifact. Auto-attachment requires a real filter, acknowledged field and glyph path; otherwise the original clock is retained and the unmasked blur rectangle is not mounted. Existing enabled preferences cannot bypass this readiness check.
+
+Native build packaging now separates arm64 rootless (`var/jb/`) from arm64e RootHide (`Library/`, relocation-relative dylib ID and substrate dependency). Packages are signed and strict-verified before and after extraction; Mach-O subtype and dependency paths are checked. Device behavior is untested.
+
+## Prior failed native build
 
 - Repository: Ning9527Repo/LiquidClock, main.
 - Build input commit: `6c43f9e6b9e40f106924439edd68e389fdae7a5a`.
@@ -20,8 +28,8 @@
 
 ## Remaining blockers
 
-The four glass base-class implementations and their transitive renderer/filter dependencies must be recovered or supplied as real source before a standalone build can link. Interfaces, empty classes, unresolved-symbol linker flags, or repackaging the original multi-feature binary are not substitutes.
+The four class-level link dependencies are implemented by the new base sources. Their original transitive custom renderer/filter-registration dependencies are still incomplete. Interfaces, empty classes, unresolved-symbol linker flags, or repackaging the original multi-feature binary are not substitutes for those missing rendering algorithms.
 
 Runtime hook behavior is still mostly repaint forwarding, not evidence that the original replacement functions were reconstructed. Shared field publication does not currently supply a complete original renderer pipeline. A successful future link alone will not prove visual/function parity.
 
-Current workflow's arm64e branch still uses the rootless package scheme. It must be made into a correctly adapted RootHide build and validated before an arm64e package is described as a deliverable. No installation, injection, respring or repository package publication was performed.
+The workflow now uses native macOS compilation and separate package layouts with checked architecture, relocation-relative dependencies and strict signatures. This is not device validation. No installation, injection, respring or repository package publication was performed.

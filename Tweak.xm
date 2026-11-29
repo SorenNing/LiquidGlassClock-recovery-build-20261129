@@ -11,6 +11,7 @@
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
 #import <objc/runtime.h>
+#import <substrate.h>
 #import "LGClockGlassView.h"
 #import "LGClockLayoutDriver.h"
 #import "LGClockSupport.h"
@@ -18,6 +19,12 @@
 #import "LGClockSavedDockCoordinator.h"
 
 static LGClockLayoutDriver *gDriver;
+
+static void LGClockPreferencesChanged(CFNotificationCenterRef center, void *observer,
+                                     CFStringRef name, const void *object,
+                                     CFDictionaryRef userInfo) {
+    LGReloadPreferences();
+}
 
 static void LGClockAttachToDateView(UIView *dateView) {
     if (!dateView) return;
@@ -32,6 +39,9 @@ static void LGClockAttachToDateView(UIView *dateView) {
     LGClockGlassView *glass = [[LGClockGlassView alloc] initWithFrame:frame];
     glass.autoresizingMask = UIViewAutoresizingFlexibleWidth | UIViewAutoresizingFlexibleHeight;
     [glass refreshAppearance];
+    // Do not attach an unmasked blur rectangle or replace stock time until
+    // the actual clock filter, field acknowledgement and glyph path exist.
+    if (!glass.clockRendererReady) return;
     [dateView addSubview:glass];
     objc_setAssociatedObject(dateView, kGlassKey, glass, OBJC_ASSOCIATION_RETAIN_NONATOMIC);
 
@@ -534,7 +544,6 @@ static void lg_runtime_d1(id self, SEL _cmd, BOOL a1) {
 
 static IMP g_d2;
 static void lg_runtime_d2(id self, SEL _cmd) {
-    LGClockHookDidFire(@"MediaRemoteUI.CoverSheetBackgroundViewController", @"dealloc", self);
     ((void (*)(id, SEL))g_d2)(self, _cmd);
 }
 
@@ -550,10 +559,9 @@ static void LGClockInstallRuntimeHooks(void) {
         if (!c) c = NSClassFromString(@"_TtC11PosterBoard34LockScreenPosterCollectionViewCell");
         if (c) {
             Method m = class_getInstanceMethod(c, @selector(layoutSubviews));
-            if (m) {
-                g_d0 = method_getImplementation(m);
+            if (m && !g_d0) {
                 // __hook__ PosterBoard.LockScreenPosterCollectionViewCell layoutSubviews
-                method_setImplementation(m, (IMP)lg_runtime_d0);
+                MSHookMessageEx(c, @selector(layoutSubviews), (IMP)lg_runtime_d0, &g_d0);
             }
         }
     }
@@ -561,10 +569,9 @@ static void LGClockInstallRuntimeHooks(void) {
         Class c = NSClassFromString(@"MediaRemoteUI.CoverSheetBackgroundViewController");
         if (c) {
             Method m = class_getInstanceMethod(c, @selector(setArtworkVisible:));
-            if (m) {
-                g_d1 = method_getImplementation(m);
+            if (m && !g_d1) {
                 // __hook__ MediaRemoteUI.CoverSheetBackgroundViewController setArtworkVisible:
-                method_setImplementation(m, (IMP)lg_runtime_d1);
+                MSHookMessageEx(c, @selector(setArtworkVisible:), (IMP)lg_runtime_d1, &g_d1);
             }
         }
     }
@@ -572,10 +579,9 @@ static void LGClockInstallRuntimeHooks(void) {
         Class c = NSClassFromString(@"MediaRemoteUI.CoverSheetBackgroundViewController");
         if (c) {
             Method m = class_getInstanceMethod(c, sel_registerName("dealloc"));
-            if (m) {
-                g_d2 = method_getImplementation(m);
+            if (m && !g_d2) {
                 // __hook__ MediaRemoteUI.CoverSheetBackgroundViewController dealloc
-                method_setImplementation(m, (IMP)lg_runtime_d2);
+                MSHookMessageEx(c, sel_registerName("dealloc"), (IMP)lg_runtime_d2, &g_d2);
             }
         }
     }
@@ -583,10 +589,9 @@ static void LGClockInstallRuntimeHooks(void) {
         Class c = NSClassFromString(@"PosterBoard.LockScreenPosterCollectionViewCell");
         if (c) {
             Method m = class_getInstanceMethod(c, @selector(descriptorsDidChangeForDescriptorProvider:));
-            if (m) {
-                g_d3 = method_getImplementation(m);
+            if (m && !g_d3) {
                 // __hook__ PosterBoard.LockScreenPosterCollectionViewCell descriptorsDidChangeForDescriptorProvider:
-                method_setImplementation(m, (IMP)lg_runtime_d3);
+                MSHookMessageEx(c, @selector(descriptorsDidChangeForDescriptorProvider:), (IMP)lg_runtime_d3, &g_d3);
             }
         }
     }
@@ -595,7 +600,7 @@ static void LGClockInstallRuntimeHooks(void) {
 %ctor {
     LGReloadPreferences();
     CFNotificationCenterAddObserver(CFNotificationCenterGetDarwinNotifyCenter(), NULL,
-        (CFNotificationCallback)LGReloadPreferences,
+        LGClockPreferencesChanged,
         (__bridge CFStringRef)kLGClockPrefsChangedNotification, NULL,
         CFNotificationSuspensionBehaviorDeliverImmediately);
     LGClockInstallRuntimeHooks();

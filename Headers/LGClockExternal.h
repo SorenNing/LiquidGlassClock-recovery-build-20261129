@@ -6,39 +6,11 @@
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
 
-#pragma mark - LiquidGlass base views (host tweak)
-
-@class LGVibranceView;
-
-@interface LGLiveBackdropView : UIView
-- (instancetype)initWithFrame:(CGRect)frame
-                    groupName:(NSString *)groupName
-                   filterType:(NSString *)filterType;
-@property (nonatomic, copy) NSNumber *lgNativeBlurRadiusOverride;
-@property (nonatomic, copy) NSNumber *lgSpecularEnabledOverride;
-- (void)lgInvalidateFilterContents;
-- (void)applyFilters;
-@end
-
-@interface LGButtonView : UIView
-@property (nonatomic) UIView *backgroundContainer;
-@property (nonatomic) LGVibranceView *innerGlowView;
-- (void)updateLayoutWithFrame:(CGRect)frame;
-@end
-
-@interface LGBlurView : UIView
-- (instancetype)initWithFrame:(CGRect)frame blurRadius:(double)radius;
-@property (nonatomic) double blurRadius;
-- (void)setBlurRadius:(double)radius;
-- (void)applyFilters;
-@property (nonatomic) BOOL followsSurfaceLiquidity;
-@end
-
-@interface LGVibranceView : UIView
-- (instancetype)initWithFrame:(CGRect)frame saturation:(double)saturation contrast:(double)contrast;
-@property (nonatomic) double brightness;
-@property (nonatomic) double diameter;
-@end
+#pragma mark - Independent source implementations of clock base views
+#import "LGClockBaseBackdrop.h"
+#import "LGClockBaseBlur.h"
+#import "LGClockBaseVibrance.h"
+#import "LGClockBaseButton.h"
 
 
 #pragma mark - dock protocol used by the notification-list hooks
