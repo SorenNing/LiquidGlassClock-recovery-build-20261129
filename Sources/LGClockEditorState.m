@@ -1,8 +1,21 @@
 
 #import "LGClockEditorState.h"
 #import "LGClockSupport.h"
+#import <objc/runtime.h>
 #import <QuartzCore/QuartzCore.h>
 #import <notify.h>
+
+@interface UIViewController (LGClockEditorPrivate)
+- (id)focusedComplicationElement;
+- (BOOL)isPresentingModalViewController;
+- (void)setHasUpdatedLookProperties:(BOOL)value;
+- (UIScrollView *)scrollView;
+@end
+
+@interface NSObject (LGClockPosterConfigurationPrivate)
+- (NSDictionary *)loadUserInfoWithError:(NSError **)error;
+- (BOOL)storeUserInfo:(NSDictionary *)userInfo error:(NSError **)error;
+@end
 
 @implementation LGClockEditorState
 // original IMP 0x62c54 — live progress, easing out of the last clock animation
