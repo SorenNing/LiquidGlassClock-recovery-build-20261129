@@ -29,13 +29,19 @@ jobs:
           xcrun --sdk macosx clang -std=c11 -Wall -Wextra -Werror -IFieldPipeline tests/field_pipeline_test.c FieldPipeline/*.c -lm -lpthread -o build/tests/field-pipeline-test
           build/tests/field-pipeline-test
       - name: Test actual UIKit and CoreText glyph capture
+        timeout-minutes: 15
         run: python3 tools/test_glyph_native.py
       - name: Verify public Metal toolchain
+        id: metal_toolchain
+        if: ${{ !cancelled() }}
+        timeout-minutes: 10
         run: |
           if ! xcrun --sdk macosx metal --version; then
             xcodebuild -downloadComponent MetalToolchain
           fi
       - name: Test production Metal encoder and genuine completion ACK
+        if: ${{ !cancelled() && steps.metal_toolchain.outcome == 'success' }}
+        timeout-minutes: 5
         run: python3 tools/test_renderer_native.py
       - name: Build and verify signed arm64 and arm64e packages
         run: python3 tools/build_native.py

@@ -9,9 +9,10 @@ BUNDLE='com.ning.liquidglassclock.glyphtests'
 
 def run(args, **kwargs):
     args=list(map(str,args)); print('+',' '.join(args),flush=True)
+    kwargs.setdefault('timeout',600)
     return subprocess.run(args,cwd=ROOT,check=True,**kwargs)
 
-def output(args): return subprocess.check_output(list(map(str,args)),text=True,cwd=ROOT).strip()
+def output(args): return subprocess.check_output(list(map(str,args)),text=True,cwd=ROOT,timeout=120).strip()
 
 def select_simulator(devices, runtimes):
     def version(r): return tuple(map(int,r['version'].split('.')))
@@ -68,6 +69,7 @@ def main():
         result=json.loads(RESULT.read_text());assert result.get('passed'),result
         print(json.dumps(result,indent=2))
     finally:
-        subprocess.run(['xcrun','simctl','shutdown',device],check=False)
-        subprocess.run(['xcrun','simctl','delete',device],check=False)
+        for action in ('shutdown','delete'):
+            try: subprocess.run(['xcrun','simctl',action,device],check=False,timeout=30)
+            except subprocess.TimeoutExpired: print('Simulator cleanup timed out:',action,flush=True)
 if __name__=='__main__':main()

@@ -98,6 +98,10 @@ static NSAttributedString *LACSource(UILabel *label) {
             usingBlock:^(NSDictionary *attrs, NSRange range, BOOL *stop) {
                 (void)stop;
                 NSMutableDictionary *frozen=[attrs mutableCopy];
+                // Separate Foundation's interned attribute dictionary from the
+                // caller's equal-valued mutable entries; stable across snapshots
+                // so cache equality is unaffected. CoreText ignores this key.
+                frozen[@"com.ning.lgc.immutableGlyphSnapshot"]=@YES;
                 id p=attrs[NSParagraphStyleAttributeName];
                 if ([p isKindOfClass:NSParagraphStyle.class])
                     frozen[NSParagraphStyleAttributeName]=[p copy];
