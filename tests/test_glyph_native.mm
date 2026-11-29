@@ -100,7 +100,9 @@ static void rich_text(void) {
     NSArray *frozenDirections=[source attribute:NSWritingDirectionAttributeName atIndex:8 effectiveRange:NULL];
     NSString *frozenLanguage=[source attribute:(__bridge NSString *)kCTLanguageAttributeName atIndex:8 effectiveRange:NULL];
     p.lineSpacing=19; directions[0]=@(NSWritingDirectionLeftToRight); [language setString:@"en"];
-    assert(frozen.lineSpacing==3 && [frozenDirections[0] intValue]!=(int)NSWritingDirectionLeftToRight);
+    fprintf(stderr,"snapshot lineSpacing=%.2f direction=%d language=%s\\n",(double)frozen.lineSpacing,[frozenDirections[0] intValue],frozenLanguage.UTF8String);
+    assert(frozen.lineSpacing==3);
+    assert([frozenDirections[0] intValue]!=(int)NSWritingDirectionLeftToRight);
     assert([frozenLanguage isEqual:@"ar"]);
     /* Inspect real CoreText runs: font/rich attributes survive shaping. */
     CTLineRef line=CTLineCreateWithAttributedString((__bridge CFAttributedStringRef)normalized); assert(line);
