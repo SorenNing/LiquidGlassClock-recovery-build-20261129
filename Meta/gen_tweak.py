@@ -242,8 +242,8 @@ def build():
             if fb:
                 lookup = ('NSClassFromString(@"%s");\n        if (!c) c = NSClassFromString(@"%s")'
                           % (cls, fb))
-            if ps:
-                selstr = '@selector(%s)' % sel
+            if sel == 'dealloc':
+                selstr = 'sel_registerName("dealloc")'
             else:
                 selstr = '@selector(%s)' % sel
             out.append('    {')

@@ -8,6 +8,8 @@
 
 #pragma mark - LiquidGlass base views (host tweak)
 
+@class LGVibranceView;
+
 @interface LGLiveBackdropView : UIView
 - (instancetype)initWithFrame:(CGRect)frame
                     groupName:(NSString *)groupName

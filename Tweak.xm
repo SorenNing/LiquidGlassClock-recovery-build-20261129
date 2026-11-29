@@ -571,7 +571,7 @@ static void LGClockInstallRuntimeHooks(void) {
     {
         Class c = NSClassFromString(@"MediaRemoteUI.CoverSheetBackgroundViewController");
         if (c) {
-            Method m = class_getInstanceMethod(c, @selector(dealloc));
+            Method m = class_getInstanceMethod(c, sel_registerName("dealloc"));
             if (m) {
                 g_d2 = method_getImplementation(m);
                 // __hook__ MediaRemoteUI.CoverSheetBackgroundViewController dealloc

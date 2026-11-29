@@ -2,6 +2,7 @@
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
 #import "LGClockExternal.h"
+#import "LGClockSavedNotificationList.h"
 
 @interface LGClockSavedDockCoordinator : NSObject <LGClockSavedNotificationListDock>
 {
