@@ -157,7 +157,7 @@
         [weakSelf saveWeight:weakSlider];
     }]];
 
-    [[self.picker view] presentViewController:alert animated:YES completion:nil];
+    [self.picker presentViewController:alert animated:YES completion:nil];
 }
 // original IMP 0x6e2b8
 - (void)changeMode:(UISegmentedControl *)sender {
@@ -203,7 +203,6 @@
         }];
     [UIView performWithoutAnimation:^{
         sheet.detents = @[detent];
-        [sheet animateChanges];
     }];
 }
 // original IMP 0x6e8a0
