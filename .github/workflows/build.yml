@@ -8,17 +8,54 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Install Theos
+      - name: Install Theos and iOS SDK
         run: |
           git clone --depth 1 https://github.com/theos/theos.git "$RUNNER_TEMP/theos"
+          git clone --depth 1 https://github.com/theos/sdks.git "$RUNNER_TEMP/sdks"
           echo "THEOS=$RUNNER_TEMP/theos" >> "$GITHUB_ENV"
           echo "THEOS_MAKE_PATH=$RUNNER_TEMP/theos/makefiles" >> "$GITHUB_ENV"
-          brew install ldid
-      - name: Build arm64 and arm64e packages
+          echo "THEOS_SDKS=$RUNNER_TEMP/sdks" >> "$GITHUB_ENV"
+          brew install ldid dpkg
+      - name: Build arm64 package
         run: |
-          make clean package THEOS_PACKAGE_SCHEME=rootless ARCHS='arm64 arm64e'
+          set -euo pipefail
+          sed -i '' 's/^Architecture:.*/Architecture: iphoneos-arm64/' control
+          rm -rf packages
+          make clean package THEOS_PACKAGE_SCHEME=rootless ARCHS=arm64
+          mkdir -p "$RUNNER_TEMP/out"
+          set -- packages/*.deb
+          test "$#" -eq 1
+          dpkg-deb -f "$1" Architecture | grep -qx iphoneos-arm64
+          cp "$1" "$RUNNER_TEMP/out/LiquidGlassClock-arm64.deb"
+      - name: Build arm64e package
+        run: |
+          set -euo pipefail
+          sed -i '' 's/^Architecture:.*/Architecture: iphoneos-arm64e/' control
+          rm -rf packages
+          make clean package THEOS_PACKAGE_SCHEME=rootless ARCHS=arm64e
+          set -- packages/*.deb
+          test "$#" -eq 1
+          dpkg-deb -f "$1" Architecture | grep -qx iphoneos-arm64e
+          mkdir -p "$RUNNER_TEMP/out"
+          cp "$1" "$RUNNER_TEMP/out/LiquidGlassClock-arm64e.deb"
+      - name: Verify arm64e Mach-O subtype
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/check"
+          dpkg-deb -x "$RUNNER_TEMP/out/LiquidGlassClock-arm64e.deb" "$RUNNER_TEMP/check"
+          python3 - "$RUNNER_TEMP/check" <<'PY'
+          import glob, os, struct, sys
+          files = glob.glob(os.path.join(sys.argv[1], '**', '*.dylib'), recursive=True)
+          assert files, 'no dylib found in arm64e package'
+          for path in files:
+              data = open(path, 'rb').read(12)
+              assert data[:4] == b'\xcf\xfa\xed\xfe', f'{path}: not 64-bit little-endian Mach-O'
+              subtype = struct.unpack('<I', data[8:12])[0] & 0xffffffff
+              assert subtype == 0x80000002, f'{path}: wrong arm64e subtype {subtype:#x}'
+              print(f'{os.path.basename(path)} subtype={subtype:#x}')
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: LiquidGlassClock-debs
-          path: packages/*.deb
+          path: ${{ runner.temp }}/out/*.deb
           if-no-files-found: error
