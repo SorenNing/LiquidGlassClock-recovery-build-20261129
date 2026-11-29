@@ -4,6 +4,12 @@
 #import <QuartzCore/QuartzCore.h>
 #import <objc/runtime.h>
 
+@interface NSObject (LGClockLayoutStatePrivate)
+- (BOOL)clockAnimating;
+- (BOOL)widgetAnimating;
+- (BOOL)animating;
+@end
+
 // original IMPs: start 0x67108 / tick: 0x67314 / accessors 0x6c484..0x6c4ac
 @implementation LGClockLayoutDriver
 
