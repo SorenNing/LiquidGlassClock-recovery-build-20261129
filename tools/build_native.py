@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DYNAMIC = 'Library/MobileSubstrate/DynamicLibraries'
 NAME = 'LiquidGlassClock'
-VERSION = '0.1.5~pipeline2'
+VERSION = '0.1.5~pipeline3'
 
 def run(*args, capture=False):
     print('+', ' '.join(map(str, args)), flush=True)
