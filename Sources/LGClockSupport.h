@@ -38,27 +38,11 @@ BOOL LGIsPreferencesProcess(void);
 BOOL LGIsAtLeastiOS16(void);
 NSString *LGMainBundleIdentifier(void);
 
-// ---- clock shared field (SpringBoard <-> backboardd) ----
-// Field header layout (from ivar type ^{?=IIQQQQIIffI}):
-//   uint32 magic;  uint32 version;  uint64 generation; uint64 epoch;
-//   uint32 width;  uint32 height;  uint32 orientation; uint32 flags;
-//   float  pointsW; float pointsH; uint32 slot;
-typedef struct LGClockFieldHeader {
-    uint32_t magic;
-    uint32_t version;
-    uint64_t generation;
-    uint64_t producer;
-    uint64_t firstGeneration;
-    uint64_t reserved;
-    uint32_t width;
-    uint32_t height;
-    uint32_t orientation;
-    uint32_t flags;
-    float    pointsW;
-    float    pointsH;
-    uint32_t slot;
-    uint32_t pad;
-} LGClockFieldHeader;
+// ---- clock shared field (SpringBoard <-> future Backboard consumer) ----
+// void* is an owned opaque per-view handle, NOT a pointer to shared bytes.
+// Wire format is defined once in FieldPipeline/LGCFieldProtocol.h: 64-byte
+// version-2 header followed by width*height real float32 distance samples.
+// Do not reinterpret handles or overwrite consumer acknowledgement metadata.
 
 void *LGClockEditorFieldMap(BOOL createIfMissing);
 void *LGClockPosterFieldMap(unsigned int slot);
@@ -124,6 +108,9 @@ extern const CGFloat kLGClockGlassBlurRadius;
 // ---- shared clock field helpers ----
 void *LGClockMapSharedClockField(void);
 long  LGClockAllocatePosterSlot(void);
+void  LGClockReleasePosterSlot(long slot);
+void  LGClockFieldInvalidate(void *mapping);
+BOOL  LGClockFieldPublishView(void *mapping, UIView *source, CGFloat scale);
 void  LGClockFieldSetOrientation(void *map, uint32_t orientation, CGSize screen);
 uint32_t LGClockFieldOrientation(void *map);
 BOOL  LGClockFieldGenerationReady(void *map, uint64_t firstGeneration);

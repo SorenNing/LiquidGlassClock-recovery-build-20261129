@@ -29,9 +29,19 @@ LiquidGlassClock_FILES = Tweak.xm \
     Sources/LGClockSavedPosterDepthMask.m \
     Sources/LGClockSavedPosterLayout.m \
     Sources/LGClockSupport.m \
-    Sources/LGClockWidgetDragRelay.m
+    Sources/LGClockWidgetDragRelay.m \
+    Sources/LGClockFieldBridge.m \
+    FieldPipeline/LACClockSDF.c \
+    FieldPipeline/LACClockFieldPublisher.c \
+    FieldPipeline/LGCFieldReader.c \
+    FieldPipeline/NGClockFieldCodec.c \
+    FieldPipeline/LGCFieldPipeline.c \
+    GlyphPipeline/LACClockTextField.mm \
+    RendererPipeline/LACClockData.cpp \
+    RendererPipeline/LACClockMetal.mm
 
-LiquidGlassClock_CFLAGS = -fobjc-arc -IHeaders -ISources -Wno-everything
-LiquidGlassClock_FRAMEWORKS = UIKit QuartzCore CoreGraphics Foundation
+LiquidGlassClock_CFLAGS = -fobjc-arc -include Headers/LGClockClassNamespace.h -IHeaders -ISources -IFieldPipeline -IGlyphPipeline -IRendererPipeline -Wno-everything
+LiquidGlassClock_FRAMEWORKS = UIKit QuartzCore CoreGraphics CoreText Foundation Metal
+LiquidGlassClock_LIBRARIES = c++
 
 include $(THEOS_MAKE_PATH)/tweak.mk

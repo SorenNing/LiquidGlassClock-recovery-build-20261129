@@ -1,0 +1,12 @@
+[
+  {
+    "file": "GlyphPipeline/LACClockTextField.h",
+    "origin": "src/clock/LACClockTextField.h",
+    "sha256": "5d1863b14c4485f7ce1ebf5fc59c49f8f8ac03a547edc04b350fb326e623e4a0"
+  },
+  {
+    "file": "GlyphPipeline/LACClockTextField.mm",
+    "origin": "src/clock/LACClockTextField.mm",
+    "sha256": "83f5927b9d267b871cbaa3099f0f75cf158ceacfa0464962c5606b1d5f640d62"
+  }
+]

@@ -1,0 +1,5 @@
+# RendererPipeline (recovered source; not registered)
+
+Source copied from user-owned `liquidclock-renderer-reference-011` (renderer/ClockOnly.metal, renderer/clock_uniforms.h, src/backboard/LACClockMetal.{h,mm}, LACClockData.{h,cpp}, field/clock_field_protocol.h, src/clock/NGClockFieldCodec.h). LACClockData includes were adjusted to this self-contained directory; NGClockFieldCodec.c is copied from the project's FieldPipeline. Original source attribution retained here. This module is an isolated renderer/backend source import, not a claim of the sample's original shader or filter identity: the extracted ClockOnly shader is a reconstructed glyph-only shader. No private Backboard registration, auto-entry, host mutation, or package integration.
+
+`LACClockMetalInitialize` assumes secure producer-file mappings and parameters from its original Backboard adapter. The standalone Metal test exercises public Metal directly with the real imported ClockOnly shader and R16Float field data; it does not pretend to validate private registration or original app callback delivery.

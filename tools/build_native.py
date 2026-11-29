@@ -71,11 +71,21 @@ def build(arch, sdk, theos):
     with generated.open('w') as target:
         subprocess.run(['perl', str(theos/'bin/logos.pl'), str(ROOT/'Tweak.xm')], cwd=ROOT, stdout=target, check=True)
     objects = []
-    for source in [generated, *sorted((ROOT/'Sources').glob('*.m'))]:
-        obj = out/(source.stem + '.o')
-        args = ['xcrun', '--sdk', 'iphoneos', 'clang++' if source.suffix == '.mm' else 'clang',
-                '-target', arch + '-apple-ios15.0', '-isysroot', sdk, '-fobjc-arc', '-fblocks', '-O2',
-                '-I'+str(ROOT/'Headers'), '-I'+str(ROOT/'Sources'), '-I'+str(theos/'include'),
+    sources = [generated, *sorted((ROOT/'Sources').glob('*.m')),
+               *sorted((ROOT/'FieldPipeline').glob('*.c')),
+               ROOT/'GlyphPipeline/LACClockTextField.mm',
+               ROOT/'RendererPipeline/LACClockData.cpp', ROOT/'RendererPipeline/LACClockMetal.mm']
+    for source in sources:
+        obj = out/(source.parent.name + '-' + source.stem + '.o')
+        cpp = source.suffix in ('.mm', '.cpp')
+        language = ['-std=c++17'] if cpp else []
+        if source.suffix in ('.m', '.mm'): language += ['-fobjc-arc', '-fblocks']
+        args = ['xcrun', '--sdk', 'iphoneos', 'clang++' if cpp else 'clang',
+                '-target', arch + '-apple-ios15.0', '-isysroot', sdk, *language, '-O2',
+                '-include',str(ROOT/'Headers/LGClockClassNamespace.h'),
+                '-I'+str(ROOT/'Headers'), '-I'+str(ROOT/'Sources'),
+                '-I'+str(ROOT/'FieldPipeline'), '-I'+str(ROOT/'GlyphPipeline'), '-I'+str(ROOT/'RendererPipeline'),
+                '-I'+str(theos/'include'),
                 '-I'+str(theos/'vendor/include'), '-I'+str(theos/'vendor/include/iphone'),
                 '-I'+str(theos/'include/iphone'),
                 '-F'+str(theos/'vendor/lib'), '-F'+str(theos/'lib'),
@@ -88,6 +98,7 @@ def build(arch, sdk, theos):
     run('xcrun', '--sdk', 'iphoneos', 'clang++', '-target', arch+'-apple-ios15.0', '-isysroot', sdk,
         '-dynamiclib', '-Wl,-install_name,'+image_id, *objects,
         '-framework', 'UIKit', '-framework', 'QuartzCore', '-framework', 'Foundation', '-framework', 'CoreGraphics',
+        '-framework', 'CoreText', '-framework', 'Metal',
         '-L'+str(out), '-lsubstrate', '-o', dylib)
     run('codesign', '--force', '--sign', '-', '--timestamp=none', dylib)
     receipt = verify_macho(dylib, arch, image_id)

@@ -6,7 +6,7 @@ permissions:
 jobs:
   build:
     runs-on: macos-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Install Logos build support
@@ -23,6 +23,20 @@ jobs:
           mkdir -p build/tests
           xcrun --sdk macosx clang -fobjc-arc -fblocks -Wall -Wextra -Wno-unused-parameter -IHeaders tests/hook_installer_test.m Sources/LGClockHookInstaller.m -framework Foundation -framework CoreGraphics -o build/tests/hook-installer-test
           build/tests/hook-installer-test
+      - name: Test real float32 field publication and stable consumer snapshots
+        run: |
+          mkdir -p build/tests
+          xcrun --sdk macosx clang -std=c11 -Wall -Wextra -Werror -IFieldPipeline tests/field_pipeline_test.c FieldPipeline/*.c -lm -lpthread -o build/tests/field-pipeline-test
+          build/tests/field-pipeline-test
+      - name: Test actual UIKit and CoreText glyph capture
+        run: python3 tools/test_glyph_native.py
+      - name: Verify public Metal toolchain
+        run: |
+          if ! xcrun --sdk macosx metal --version; then
+            xcodebuild -downloadComponent MetalToolchain
+          fi
+      - name: Test production Metal encoder and genuine completion ACK
+        run: python3 tools/test_renderer_native.py
       - name: Build and verify signed arm64 and arm64e packages
         run: python3 tools/build_native.py
       - name: Preserve diagnostic receipts
@@ -30,7 +44,11 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: LiquidGlassClock-build-diagnostics
-          path: dist/*.json
+          path: |
+            dist/*.json
+            build/glyph-native/result.json
+            build/glyph-native/*.log
+            build/renderer-native/result.json
           if-no-files-found: ignore
       - uses: actions/upload-artifact@v4
         with:

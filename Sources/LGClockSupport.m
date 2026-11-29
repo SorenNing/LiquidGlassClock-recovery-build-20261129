@@ -116,53 +116,8 @@ NSString *LGMainBundleIdentifier(void) {
     return NSBundle.mainBundle.bundleIdentifier ?: @"";
 }
 
-#pragma mark - shared field
-
-static void *gEditorField;
-static void *gPosterFields[16];
-
-static void *LGMapField(const char *path, size_t size, BOOL create) {
-    int flags = O_RDWR | (create ? O_CREAT : 0);
-    int fd = open(path, flags, 0600);
-    if (fd < 0) {
-        LGLog(@"[ClockEditor] cannot open shared field: %d", errno);
-        return NULL;
-    }
-    struct stat st;
-    if (fstat(fd, &st) != 0 || !S_ISREG(st.st_mode) || st.st_uid != getuid() ||
-        (st.st_mode & 077) != 0) {
-        close(fd);
-        return NULL;
-    }
-    if ((size_t)st.st_size < size) {
-        if (!create) { close(fd); return NULL; }
-        if (ftruncate(fd, (off_t)size) != 0) { close(fd); return NULL; }
-    }
-    void *m = mmap(NULL, size, PROT_READ | PROT_WRITE, MAP_SHARED, fd, 0);
-    close(fd);
-    if (m == MAP_FAILED) return NULL;
-    return m;
-}
-
-void *LGClockEditorFieldMap(BOOL createIfMissing) {
-    static void *cached;
-    if (cached) return cached;
-    cached = LGMapField("/var/mobile/Library/Accessibility/liquidglass-clock-editor-field.bin",
-                       0x180, createIfMissing);
-    return cached;
-}
-
-void *LGClockPosterFieldMap(unsigned int slot) {
-    if (slot > 15) return NULL;
-    if (gPosterFields[slot]) return gPosterFields[slot];
-    gPosterFields[slot] = LGMapField("/var/mobile/Library/Accessibility/liquidglass-clock-poster-fields.bin",
-                                    0x80, NO);
-    return gPosterFields[slot];
-}
-
-void LGClockFieldUnmap(void *mapping) {
-    if (mapping) munmap(mapping, 0x180);
-}
+// Field mapping/publication is implemented in LGClockFieldBridge.m using
+// FieldPipeline's checked opaque handles and real float32 glyph payloads.
 
 #pragma mark - reconstructed constants
 
@@ -181,55 +136,6 @@ const CGFloat kLGClockSpecularSaturation = 2.2;
 const CGFloat kLGClockSpecularBrightness = 0.0;
 const CGFloat kLGClockGlassBlurRadius = 6.0;
 const char kLGClockAnimatorKey = 0;
-
-#pragma mark - shared clock field
-
-static void *gSharedClockField;
-
-void *LGClockMapSharedClockField(void) {
-    if (gSharedClockField) return gSharedClockField;
-    gSharedClockField = LGMapField("/var/mobile/Library/Accessibility/liquidglass-clock-field.bin",
-                                   0x180, YES);
-    return gSharedClockField;
-}
-
-long LGClockAllocatePosterSlot(void) {
-    // slots 0..15, tracked in the same bitfield the original keeps in __DATA
-    static uint8_t used[16];
-    for (int i = 0; i < 16; i++) {
-        if (!used[i]) { used[i] = 1; return i; }
-    }
-    return -1;
-}
-
-void LGClockFieldSetOrientation(void *map, uint32_t orientation, CGSize screen) {
-    if (!map) return;
-    LGClockFieldHeader *h = (LGClockFieldHeader *)map;
-    h->orientation = orientation;
-    h->pointsW = (float)screen.width;
-    h->pointsH = (float)screen.height;
-    __sync_synchronize();
-}
-
-uint32_t LGClockFieldOrientation(void *map) {
-    if (!map) return 0;
-    return ((LGClockFieldHeader *)map)->orientation;
-}
-
-BOOL LGClockFieldGenerationReady(void *map, uint64_t firstGeneration) {
-    if (!map) return NO;
-    LGClockFieldHeader *h = (LGClockFieldHeader *)map;
-    return h->generation != 0 && h->generation >= firstGeneration;
-}
-
-void LGClockFieldPublish(void *map, CGPathRef path, CGSize size, NSString *text) {
-    if (!map) return;
-    LGClockFieldHeader *h = (LGClockFieldHeader *)map;
-    h->width = (uint32_t)size.width;
-    h->height = (uint32_t)size.height;
-    h->generation++;
-    __sync_synchronize();
-}
 
 CGPathRef LGClockScaledPath(CGPathRef path, CGSize canvas, CGFloat scale, double bezel) {
     if (!path) return NULL;

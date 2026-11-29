@@ -40,14 +40,14 @@
     _material.layer.mask = _glyphMask;
     [self addSubview:_material];
 
-    _blur = [[NSClassFromString(@"LGBlurView") alloc] initWithFrame:bounds blurRadius:6.0];
+    _blur = [[LGCStandaloneBlurView alloc] initWithFrame:bounds blurRadius:6.0];
     if ([_blur respondsToSelector:@selector(setFollowsSurfaceLiquidity:)]) {
         [_blur setFollowsSurfaceLiquidity:YES];
     }
     [_blur.layer setValue:@(1.0) forKey:@"scale"];
     [self addSubview:_blur];
 
-    _vibrance = [[NSClassFromString(@"LGVibranceView") alloc]
+    _vibrance = [[LGCStandaloneVibranceView alloc]
                  initWithFrame:bounds saturation:kLGClockVibranceSaturation contrast:1.0];
     [_vibrance setBrightness:kLGClockVibranceBrightness];
     _vibrance.layer.cornerRadius = 0;
@@ -86,22 +86,15 @@
     _clockSpecular.contentsScale = [UIScreen mainScreen].scale;
     [self.layer addSublayer:_clockSpecular];
 
-    _specularVibrance = [[NSClassFromString(@"LGVibranceView") alloc]
+    _specularVibrance = [[LGCStandaloneVibranceView alloc]
                          initWithFrame:bounds saturation:kLGClockSpecularSaturation contrast:1.0];
     [_specularVibrance setBrightness:kLGClockSpecularBrightness];
     [self addSubview:_specularVibrance];
 
     // shared field: editor process maps the editor field, everything else
     // maps the plain clock field (0x8c77c..0x8c884)
-    if (_editor) {
-        _mapping = LGClockEditorFieldMap(YES);
-    } else {
-        _mapping = LGClockMapSharedClockField();
-    }
-    if (_posterSlot >= 0) {
-        void *poster = LGClockPosterFieldMap((unsigned)_posterSlot);
-        if (poster) _mapping = poster;
-    }
+    if (_posterSlot >= 0) _mapping = LGClockPosterFieldMap((unsigned)_posterSlot);
+    else _mapping = _editor ? LGClockEditorFieldMap(YES) : LGClockMapSharedClockField();
 
     _firstGeneration = mach_absolute_time();
     LGRegisterClockView(self);
@@ -201,15 +194,18 @@
 - (float)invalidateField {
     _invalidated = YES;
     _fieldEpoch++;
+    LGClockFieldInvalidate(_mapping);
     return 0;
 }
 
 // original IMP 0x8f940
 - (float)publishPendingField {
     if (!_mapping || !_pendingPath) return 0;
-    LGClockFieldPublish(_mapping, _pendingPath, _pendingSize, _digitText);
-    _publishedCount++;
+    CGPathRef pending = _pendingPath;
     _pendingPath = NULL;
+    LGClockFieldPublish(_mapping, pending, _pendingSize, _digitText);
+    CGPathRelease(pending);
+    _publishedCount++;
     return 0;
 }
 
@@ -245,13 +241,12 @@
     if (scaled) CGPathRelease(scaled);
     [CATransaction commit];
 
-    if (defer) {
-        _pendingPath = CGPathCreateCopy(path);
-        _pendingSize = canvasSize;
-        _pendingDeferred = YES;
-        return;
-    }
-    _pendingDeferred = NO;
+    if (_pendingPath) CGPathRelease(_pendingPath);
+    _pendingPath = path ? CGPathCreateCopy(path) : NULL;
+    _pendingSize = canvasSize;
+    _pendingDeferred = defer;
+    if (!_pendingPath) { [self invalidateField]; return; }
+    if (defer) return;
     [self ensureFieldOwnership];
     [self publishPendingField];
 }
@@ -317,6 +312,9 @@
 // original IMP 0x8df40
 - (void)dealloc {
     LGUnregisterClockView(self);
+    LGClockFieldUnmap(_mapping);
+    _mapping = NULL;
+    LGClockReleasePosterSlot(_posterSlot);
     if (_pendingPath) CGPathRelease(_pendingPath);
     _pendingPath = NULL;
 }

@@ -4,4 +4,7 @@ dist/
 packages/
 __pycache__/
 *.pyc
+*.o
+*.air
+*.metallib
 .DS_Store
