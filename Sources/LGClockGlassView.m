@@ -74,7 +74,7 @@ extern NSHashTable *LGAllClockViews(void);
     _glass = [[NSClassFromString(@"LGLiveBackdropView") alloc]
               initWithFrame:bounds groupName:groupName filterType:0];
     if ([_glass respondsToSelector:@selector(setLgNativeBlurRadiusOverride:)]) {
-        [_glass setLgNativeBlurRadiusOverride:@(kLGClockGlassBlurRadius)];
+        [_glass setLgNativeBlurRadiusOverride:kLGClockGlassBlurRadius];
     }
     if ([_glass respondsToSelector:@selector(setLgSpecularEnabledOverride:)]) {
         [_glass setLgSpecularEnabledOverride:@YES];

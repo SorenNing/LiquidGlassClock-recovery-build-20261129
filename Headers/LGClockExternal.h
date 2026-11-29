@@ -16,6 +16,8 @@
                    filterType:(NSInteger)filterType;
 @property (nonatomic) double lgNativeBlurRadiusOverride;
 @property (nonatomic) BOOL lgSpecularEnabledOverride;
+- (void)lgInvalidateFilterContents;
+- (void)applyFilters;
 @end
 
 @interface LGButtonView : UIView
@@ -26,6 +28,9 @@
 
 @interface LGBlurView : UIView
 - (instancetype)initWithFrame:(CGRect)frame blurRadius:(double)radius;
+@property (nonatomic) double blurRadius;
+- (void)setBlurRadius:(double)radius;
+- (void)applyFilters;
 @property (nonatomic) BOOL followsSurfaceLiquidity;
 @end
 
