@@ -78,6 +78,7 @@ def build(arch, sdk, theos):
                 '-I'+str(ROOT/'Headers'), '-I'+str(ROOT/'Sources'), '-I'+str(theos/'include'),
                 '-I'+str(theos/'vendor/include'), '-I'+str(theos/'vendor/include/iphone'),
                 '-I'+str(theos/'include/iphone'),
+                '-F'+str(theos/'vendor/lib'), '-F'+str(theos/'lib'),
                 '-Wno-everything', '-Werror=implicit-function-declaration', '-c', source, '-o', obj]
         run(*args); objects.append(obj)
     stub = out/'libsubstrate.tbd'
