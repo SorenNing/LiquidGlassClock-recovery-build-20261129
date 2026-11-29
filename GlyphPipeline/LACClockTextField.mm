@@ -257,7 +257,13 @@ static BOOL LACDrawLabel(CGContextRef ctx, UIView *root, UILabel *label,
         complete=isfinite(used) && isfinite(origin.x) && isfinite(origin.y) &&
                  origin.x >= -0.01 && origin.x+fmax(0.0,used) <= r.size.width+0.01;
     }
-    if (!complete) { CFRelease(frame); return NO; }
+    if (!complete) {
+#ifdef LAC_TEXTFIELD_TEST_APP
+        fprintf(stderr, "glyph reject complete lines=%ld visible=%ld+%ld len=%lu rect=(%.2f,%.2f %.2fx%.2f) bounds=%.2fx%.2f\\n", (long)lineCount, (long)visible.location, (long)visible.length, (unsigned long)text.length, (double)r.origin.x, (double)r.origin.y, (double)r.size.width, (double)r.size.height, (double)label.bounds.size.width, (double)label.bounds.size.height);
+        for (CFIndex i=0; i<lineCount; ++i) { CTLineRef line=(CTLineRef)CFArrayGetValueAtIndex(lines,i); CGPoint origin; CTFrameGetLineOrigins(frame,CFRangeMake(i,1),&origin); double used=CTLineGetTypographicBounds(line,NULL,NULL,NULL)-CTLineGetTrailingWhitespaceWidth(line); fprintf(stderr, " line %ld origin=(%.2f,%.2f) used=%.2f\\n", (long)i,(double)origin.x,(double)origin.y,used); }
+#endif
+        CFRelease(frame); return NO;
+    }
     CGContextSaveGState(ctx);
     for (UIView *ancestor=(label==root ? nil : label.superview); ancestor; ancestor=ancestor.superview) {
         if (ancestor.clipsToBounds || ancestor==root) {
