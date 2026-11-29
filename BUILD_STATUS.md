@@ -1,5 +1,14 @@
 # Build status — 2026-11-29
 
+## Latest successful experimental native build
+
+- Run `46214822658`, attempt 1: success, both arm64 and arm64e. Input commit `c0e0c1b19912f34144f1ca0c9db2767db16a81c5`.
+- Version `0.1.3~experimental1`; code signing strict verification passed before and after package extraction for both variants.
+- arm64: 99,776 bytes; SHA-256 `bd57dd46a9e142ccb86638851b49338c2409221a96329214176a60407bdb5f30`.
+- arm64e: 100,822 bytes; SHA-256 `fb3393e638a5e6ef90d4061d32fad146488c4c50cfe6f1409f190a6cd93c30a0`; subtype `0x80000002`.
+- Official package artifact `15291208679`, ZIP digest `6ab766c941c4c0b0619dd3af6253fe38dc6316e72fda38f7aa48f028ce9f5cfc`; downloaded bytes matched GitHub digest and package receipt hashes.
+- This clears class-level native link/package blockers. It does NOT clear the renderer/functionality blockers described below.
+
 ## Current source recovery (supersedes the prior failed build below)
 
 Four independent base source units have now been added. Blur and vibrance reconstruct the observed native CAFilter chains; button/glow implement the clock-facing subset with explicitly documented animation differences. Backdrop implements actual layer creation, native blur, custom-filter lookup/attachment/readback and invalidation. No original dylib is bundled or linked and unresolved-symbol linker suppression is not used.
