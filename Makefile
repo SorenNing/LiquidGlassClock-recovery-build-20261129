@@ -28,6 +28,5 @@ LiquidGlassClock_FILES = Tweak.xm \
 
 LiquidGlassClock_CFLAGS = -fobjc-arc -IHeaders -ISources -Wno-everything
 LiquidGlassClock_FRAMEWORKS = UIKit QuartzCore CoreGraphics Foundation
-LiquidGlassClock_PRIVATE_FRAMEWORKS = BackBoardServices
 
 include $(THEOS_MAKE_PATH)/tweak.mk

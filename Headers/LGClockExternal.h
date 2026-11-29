@@ -13,9 +13,9 @@
 @interface LGLiveBackdropView : UIView
 - (instancetype)initWithFrame:(CGRect)frame
                     groupName:(NSString *)groupName
-                   filterType:(NSInteger)filterType;
-@property (nonatomic) double lgNativeBlurRadiusOverride;
-@property (nonatomic) BOOL lgSpecularEnabledOverride;
+                   filterType:(NSString *)filterType;
+@property (nonatomic, copy) NSNumber *lgNativeBlurRadiusOverride;
+@property (nonatomic, copy) NSNumber *lgSpecularEnabledOverride;
 - (void)lgInvalidateFilterContents;
 - (void)applyFilters;
 @end
