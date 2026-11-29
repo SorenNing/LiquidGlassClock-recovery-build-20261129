@@ -273,10 +273,10 @@ static BOOL LACDrawLabel(CGContextRef ctx, UIView *root, UILabel *label,
     }
     CGContextConcatCTM(ctx,LACMap(label,root));
     CGContextClipToRect(ctx,label.bounds);
-    /* Raw bitmap ROW ZERO is our top row. Keep UIKit y-down coordinates in
-     * buffer space, and flip CoreText locally exactly once. Never perform a
-     * second ph-maxY conversion or a post-render row flip. Bounds origin and
-     * all affine ancestors have already been included by LACMap. */
+    /* LACBuild maps UIKit root y-down coordinates into top-first bitmap rows.
+     * CoreText alone is y-up: flip it locally once, without another ph-maxY
+     * conversion or any post-render row flip. Bounds and affine ancestors are
+     * already included by LACMap. */
     CGContextTranslateCTM(ctx,r.origin.x,CGRectGetMaxY(r));
     CGContextScaleCTM(ctx,1,-1);
     CGContextSetTextMatrix(ctx,CGAffineTransformIdentity);
@@ -295,7 +295,11 @@ static float *LACBuild(UIView *view, NSArray *labels, float scale,
     CGContextRef ctx=gray ? CGBitmapContextCreate(mask,width,height,8,width,gray,kCGImageAlphaNone) : NULL;
     if (gray) CGColorSpaceRelease(gray);
     if (!ctx) { free(mask); return NULL; }
-    CGContextScaleCTM(ctx,scale,scale);
+    /* CGBitmapContext uses Quartz's bottom-left user space, unlike UIKit.
+     * Map the root view's top-left point to the first bitmap row explicitly;
+     * retain scale in device pixels and account for nonzero bounds origins. */
+    CGContextTranslateCTM(ctx,0,(CGFloat)height);
+    CGContextScaleCTM(ctx,scale,-scale);
     CGContextTranslateCTM(ctx,-view.bounds.origin.x,-view.bounds.origin.y);
     CGContextClipToRect(ctx,view.bounds);
     CGContextSetGrayFillColor(ctx,1,1); CGContextSetGrayStrokeColor(ctx,1,1);

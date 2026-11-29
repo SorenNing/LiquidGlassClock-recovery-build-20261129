@@ -1,6 +1,6 @@
 Package: dylv.liquidglassclock
 Name: Liquid Glass Clock (internal recovery)
-Version: 0.1.5~pipeline4
+Version: 0.1.5~pipeline5
 Architecture: iphoneos-arm64
 Description: Clock module extracted from Liquid (Gl)ass - glass clock rendering,
  editor state machine, font panel, lite editor, saved-dock coordination.

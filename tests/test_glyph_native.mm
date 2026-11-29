@@ -132,11 +132,19 @@ static void cache_contract(void) {
     LACClockSDFSnapshot a,b;
     assert(LACClockGetSDFForView(view,2,0,&a)); check_field(a);
     assert(a.width==440 && a.height==240 && a.points_width==220 && a.points_height==120);
-    size_t top=0,bottom=0;
+    size_t top=0,bottom=0,total=0;
+    uint32_t minX=a.width,maxX=0,minY=a.height,maxY=0,firstRow=a.height,lastRow=0;
     for (uint32_t y=0;y<a.height;++y) for (uint32_t x=0;x<a.width;++x)
-        if (a.distance[(size_t)y*a.width+x]<0) { if (y<a.height/2) ++top; else ++bottom; }
-    fprintf(stderr,"orientation top=%zu bottom=%zu\\n",top,bottom);
-    assert(top>100 && bottom==0); /* raw row zero really is top, not a double flip */
+        if (a.distance[(size_t)y*a.width+x]<0) {
+            ++total;
+            if (y<a.height/2) ++top; else ++bottom;
+            if (x<minX) minX=x; if (x>maxX) maxX=x;
+            if (y<minY) minY=y; if (y>maxY) maxY=y;
+            if (y<firstRow) firstRow=y; if (y>lastRow) lastRow=y;
+        }
+    fprintf(stderr,"glyph signed-distance ink bounds: x=%u..%u y=%u..%u rows=%u..%u top_half=%zu bottom_half=%zu total=%zu\n",
+            minX,maxX,minY,maxY,firstRow,lastRow,top,bottom,total);
+    assert(total>100 && top>100 && bottom==0); /* fixture glyphs belong in the top half */
     NSUInteger measurements=label.measurements;
     assert(LACClockGetSDFForView(view,2,0,&b));
     assert(a.generation==b.generation && a.distance==b.distance && label.measurements==measurements);
