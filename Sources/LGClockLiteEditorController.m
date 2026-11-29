@@ -1,6 +1,9 @@
 
 #import "LGClockLiteEditorController.h"
 #import "LGClockSupport.h"
+#import "LGClockReplacementTimeView.h"
+#import "LGClockLiteFontController.h"
+#import <objc/runtime.h>
 #import <notify.h>
 
 @implementation LGClockLiteEditorController

@@ -1,6 +1,7 @@
 // LGClockReplacementTimeView — reconstructed from binary metadata (instanceSize=136)
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
+#import "LGClockGlassView.h"
 
 @interface LGClockReplacementTimeView : UIView
 {
